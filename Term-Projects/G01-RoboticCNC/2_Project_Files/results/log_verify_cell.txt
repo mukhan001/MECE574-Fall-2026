@@ -1,0 +1,169 @@
+phase 1: reachability / joint limits / singularity
+phase 2: straight-line moves of CNC1
+phase 2: straight-line moves of CNC2
+phase 2: straight-line moves of INPUT S1
+phase 2: straight-line moves of INPUT S2
+phase 2: straight-line moves of INPUT S3
+phase 2: straight-line moves of INPUT S4
+phase 2: straight-line moves of INPUT S5
+phase 2: straight-line moves of INPUT S6
+phase 2: straight-line moves of INPUT S7
+phase 2: straight-line moves of INPUT S8
+phase 2: straight-line moves of OUTPUT S1
+phase 2: straight-line moves of OUTPUT S2
+phase 2: straight-line moves of OUTPUT S3
+phase 2: straight-line moves of OUTPUT S4
+phase 2: straight-line moves of OUTPUT S5
+phase 2: straight-line moves of OUTPUT S6
+phase 2: straight-line moves of OUTPUT S7
+phase 2: straight-line moves of OUTPUT S8
+phase 3: transfer planning
+PLAN CNC1 -> CNC2 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=1.09), HIGH(blocked,via=2,T=-)
+PLAN CNC1 -> INPUT : DIRECT  DIRECT(free,via=0,T=0.75)
+PLAN CNC1 -> OUTPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(blocked,via=2,T=-)
+PLAN CNC2 -> CNC1 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=1.09), HIGH(blocked,via=2,T=-)
+PLAN CNC2 -> INPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(free,via=1,T=3.68)
+PLAN CNC2 -> OUTPUT : DIRECT  DIRECT(free,via=0,T=0.75)
+PLAN INPUT -> CNC1 : DIRECT  DIRECT(free,via=0,T=0.75)
+PLAN INPUT -> CNC2 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(free,via=1,T=5.07)
+PLAN INPUT -> OUTPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=2.25), HIGH(free,via=0,T=3.50)
+PLAN OUTPUT -> CNC1 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(blocked,via=2,T=-)
+PLAN OUTPUT -> CNC2 : DIRECT  DIRECT(free,via=0,T=0.75)
+PLAN OUTPUT -> INPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=2.25), HIGH(free,via=0,T=3.50)
+REACHABILITY / JOINT LIMITS / SINGULARITY
+pose                   IK     joints [deg]                                             notes
+CNC1 standby           ok       -45.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+CNC1 above             ok       -45.0,    16.9,    -2.1,    -0.0,    75.2,   180.0     -
+CNC1 grasp             ok       -45.0,    21.4,     5.5,    -0.0,    63.1,   180.0     -
+CNC2 standby           ok        45.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+CNC2 above             ok        45.0,    16.9,    -2.1,    -0.0,    75.2,   180.0     -
+CNC2 grasp             ok        45.0,    21.4,     5.5,    -0.0,    63.1,   180.0     -
+INPUT S1 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S1 above         ok      -154.9,   -20.1,    34.1,    -0.0,    76.1,   160.1     -
+INPUT S1 grasp         ok      -154.9,   -14.5,    43.3,    -0.0,    61.1,   160.1     -
+INPUT S2 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S2 above         ok      -141.9,   -23.9,    36.6,    -0.0,    77.3,   173.1     -
+INPUT S2 grasp         ok      -141.9,   -18.4,    46.2,    -0.0,    62.2,   173.1     -
+INPUT S3 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S3 above         ok      -128.1,   -23.9,    36.6,    -0.0,    77.3,   186.9     -
+INPUT S3 grasp         ok      -128.1,   -18.4,    46.2,    -0.0,    62.2,   186.9     -
+INPUT S4 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S4 above         ok      -115.1,   -20.1,    34.1,    -0.0,    76.1,   199.9     -
+INPUT S4 grasp         ok      -115.1,   -14.5,    43.3,    -0.0,    61.1,   199.9     -
+INPUT S5 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S5 above         ok      -151.3,    -5.8,    22.5,    -0.0,    73.3,   163.7     -
+INPUT S5 grasp         ok      -151.3,    -0.1,    30.7,    -0.0,    59.4,   163.7     -
+INPUT S6 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S6 above         ok      -140.6,    -8.5,    25.0,    -0.0,    73.6,   174.4     -
+INPUT S6 grasp         ok      -140.6,    -2.8,    33.3,    -0.0,    59.5,   174.4     -
+INPUT S7 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S7 above         ok      -129.4,    -8.5,    25.0,    -0.0,    73.6,   185.6     -
+INPUT S7 grasp         ok      -129.4,    -2.8,    33.3,    -0.0,    59.5,   185.6     -
+INPUT S8 standby       ok      -135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+INPUT S8 above         ok      -118.7,    -5.8,    22.5,    -0.0,    73.3,   196.3     -
+INPUT S8 grasp         ok      -118.7,    -0.1,    30.7,    -0.0,    59.4,   196.3     -
+OUTPUT S1 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S1 above        ok       115.1,   -20.1,    34.1,    -0.0,    76.1,   160.1     -
+OUTPUT S1 grasp        ok       115.1,   -14.5,    43.3,    -0.0,    61.1,   160.1     -
+OUTPUT S2 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S2 above        ok       128.1,   -23.9,    36.6,    -0.0,    77.3,   173.1     -
+OUTPUT S2 grasp        ok       128.1,   -18.4,    46.2,    -0.0,    62.2,   173.1     -
+OUTPUT S3 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S3 above        ok       141.9,   -23.9,    36.6,    -0.0,    77.3,   186.9     -
+OUTPUT S3 grasp        ok       141.9,   -18.4,    46.2,    -0.0,    62.2,   186.9     -
+OUTPUT S4 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S4 above        ok       154.9,   -20.1,    34.1,    -0.0,    76.1,   199.9     -
+OUTPUT S4 grasp        ok       154.9,   -14.5,    43.3,    -0.0,    61.1,   199.9     -
+OUTPUT S5 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S5 above        ok       118.7,    -5.8,    22.5,    -0.0,    73.3,   163.7     -
+OUTPUT S5 grasp        ok       118.7,    -0.1,    30.7,    -0.0,    59.4,   163.7     -
+OUTPUT S6 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S6 above        ok       129.4,    -8.5,    25.0,    -0.0,    73.6,   174.4     -
+OUTPUT S6 grasp        ok       129.4,    -2.8,    33.3,    -0.0,    59.5,   174.4     -
+OUTPUT S7 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S7 above        ok       140.6,    -8.5,    25.0,    -0.0,    73.6,   185.6     -
+OUTPUT S7 grasp        ok       140.6,    -2.8,    33.3,    -0.0,    59.5,   185.6     -
+OUTPUT S8 standby      ok       135.0,   -36.8,    44.0,    -0.0,    82.9,   180.0     -
+OUTPUT S8 above        ok       151.3,    -5.8,    22.5,    -0.0,    73.3,   196.3     -
+OUTPUT S8 grasp        ok       151.3,    -0.1,    30.7,    -0.0,    59.4,   196.3     -
+
+APPROACH / RETREAT MOVES (straight-line collision test, 5 mm steps, doors open)
+CNC1                   standby->above: free; above->grasp: free
+CNC2                   standby->above: free; above->grasp: free
+INPUT S1               standby->above: free; above->grasp: free
+INPUT S2               standby->above: free; above->grasp: free
+INPUT S3               standby->above: free; above->grasp: free
+INPUT S4               standby->above: free; above->grasp: free
+INPUT S5               standby->above: free; above->grasp: free
+INPUT S6               standby->above: free; above->grasp: free
+INPUT S7               standby->above: free; above->grasp: free
+INPUT S8               standby->above: free; above->grasp: free
+OUTPUT S1              standby->above: free; above->grasp: free
+OUTPUT S2              standby->above: free; above->grasp: free
+OUTPUT S3              standby->above: free; above->grasp: free
+OUTPUT S4              standby->above: free; above->grasp: free
+OUTPUT S5              standby->above: free; above->grasp: free
+OUTPUT S6              standby->above: free; above->grasp: free
+OUTPUT S7              standby->above: free; above->grasp: free
+OUTPUT S8              standby->above: free; above->grasp: free
+linear moves collision-free: 36 / 36
+
+TRANSFER PLANNING (collision checking ON)
+CNC1     -> CNC2     chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=3 T=1.09 s; HIGH:blocked via=2 T=-
+                       [-45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [-22.5, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [0.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [22.5, -66.1, 30.8, -0.0, 125.3, 180.0]
+                       [45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+CNC1     -> INPUT    chosen=DIRECT      DIRECT:free via=0 T=0.75 s
+                       [-45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [-135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+CNC1     -> OUTPUT   chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=2 T=1.50 s; HIGH:blocked via=2 T=-
+                       [-45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [0.0, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [45.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+CNC2     -> CNC1     chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=3 T=1.09 s; HIGH:blocked via=2 T=-
+                       [45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [22.5, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [0.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [-22.5, -66.1, 30.8, -0.0, 125.3, 180.0]
+                       [-45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+CNC2     -> INPUT    chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=2 T=1.50 s; HIGH:free via=1 T=3.68 s
+                       [45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [0.0, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [-45.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [-135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+CNC2     -> OUTPUT   chosen=DIRECT      DIRECT:free via=0 T=0.75 s
+                       [45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+INPUT    -> CNC1     chosen=DIRECT      DIRECT:free via=0 T=0.75 s
+                       [-135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [-45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+INPUT    -> CNC2     chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=2 T=1.50 s; HIGH:free via=1 T=5.07 s
+                       [-135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [-45.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [0.0, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+INPUT    -> OUTPUT   chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=3 T=2.25 s; HIGH:free via=0 T=3.50 s
+                       [-135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [-67.5, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [0.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [67.5, -66.1, 30.8, -0.0, 125.3, 180.0]
+                       [135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+OUTPUT   -> CNC1     chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=2 T=1.50 s; HIGH:blocked via=2 T=-
+                       [135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [45.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [0.0, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [-45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+OUTPUT   -> CNC2     chosen=DIRECT      DIRECT:free via=0 T=0.75 s
+                       [135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [45.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+OUTPUT   -> INPUT    chosen=DIRECT+VIA  DIRECT:blocked via=0 T=-; DIRECT+VIA:free via=3 T=2.25 s; HIGH:free via=0 T=3.50 s
+                       [135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+                       [67.5, -69.1, 43.2, -0.0, 115.9, 180.0]
+                       [0.0, -53.5, 50.6, -0.0, 92.9, 180.0]
+                       [-67.5, -66.1, 30.8, -0.0, 125.3, 180.0]
+                       [-135.0, -36.8, 44.0, -0.0, 82.9, 180.0]
+
+RESULT: ALL CHECKS PASSED

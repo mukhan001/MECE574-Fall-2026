@@ -1,0 +1,444 @@
+======================================================================
+MAIN PROGRAM: running the dynamic controller
+[    2.42] PLAN   COLLISION_PREDICTED  CNC1->CNC2
+[    2.60] PLAN   INFO                 PLAN CNC1 -> CNC2 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=1.09), HIGH(blocked,via=2,T=-)
+[    2.69] PLAN   INFO                 PLAN CNC1 -> INPUT : DIRECT  DIRECT(free,via=0,T=0.75)
+[    2.72] PLAN   COLLISION_PREDICTED  CNC1->OUTPUT
+[    2.87] PLAN   INFO                 PLAN CNC1 -> OUTPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(blocked,via=2,T=-)
+[    2.90] PLAN   COLLISION_PREDICTED  CNC2->CNC1
+[    3.31] PLAN   INFO                 PLAN CNC2 -> CNC1 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=1.09), HIGH(blocked,via=2,T=-)
+[    3.34] PLAN   COLLISION_PREDICTED  CNC2->INPUT
+[    3.74] PLAN   INFO                 PLAN CNC2 -> INPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(free,via=1,T=3.68)
+[    3.82] PLAN   INFO                 PLAN CNC2 -> OUTPUT : DIRECT  DIRECT(free,via=0,T=0.75)
+[    3.91] PLAN   INFO                 PLAN INPUT -> CNC1 : DIRECT  DIRECT(free,via=0,T=0.75)
+[    3.94] PLAN   COLLISION_PREDICTED  INPUT->CNC2
+[    5.05] PLAN   INFO                 PLAN INPUT -> CNC2 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(free,via=1,T=5.07)
+[    5.08] PLAN   COLLISION_PREDICTED  INPUT->OUTPUT
+[    5.68] PLAN   INFO                 PLAN INPUT -> OUTPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=2.25), HIGH(free,via=0,T=3.50)
+[    5.71] PLAN   COLLISION_PREDICTED  OUTPUT->CNC1
+[    6.35] PLAN   INFO                 PLAN OUTPUT -> CNC1 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(blocked,via=2,T=-)
+[    6.44] PLAN   INFO                 PLAN OUTPUT -> CNC2 : DIRECT  DIRECT(free,via=0,T=0.75)
+[    6.46] PLAN   COLLISION_PREDICTED  OUTPUT->INPUT
+[    6.98] PLAN   INFO                 PLAN OUTPUT -> INPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=2.25), HIGH(free,via=0,T=3.50)
+[    0.02] ROBOT  STATE                INIT -> IDLE
+[    0.02] CNC2   CNC_2_EMPTY          
+[    0.02] CNC1   CNC_1_EMPTY          
+[    0.02] SCHED  TASK                 LOAD CNC2
+[    0.02] ROBOT  STATE                IDLE -> PLAN_PATH
+[    0.02] ROBOT  STATE                PLAN_PATH -> MOVE
+[    0.02] ROBOT  STATE                MOVE -> PICK_RAW
+[    2.36] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[    2.36] ROBOT  STATE                PLAN_PATH -> MOVE
+[    3.88] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[    3.88] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[    7.60] ROBOT  START_CYCLE_2        Part_01_CYLINDER
+[    7.60] ROBOT  STATE                LOAD -> IDLE
+[    7.60] SCHED  TASK                 LOAD CNC1
+[    7.60] ROBOT  STATE                IDLE -> PLAN_PATH
+[    7.61] ROBOT  STATE                PLAN_PATH -> MOVE
+[    9.12] ROBOT  STATE                MOVE -> PICK_RAW
+[    9.69] CNC2   MACHINING_START      Part_01_CYLINDER, 60.7 s
+[   10.93] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[   10.93] ROBOT  STATE                PLAN_PATH -> MOVE
+[   11.68] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   11.69] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[   15.38] ROBOT  START_CYCLE_1        Part_02_CUBE
+[   15.38] ROBOT  STATE                LOAD -> IDLE
+[   17.52] CNC1   MACHINING_START      Part_02_CUBE, 31.0 s
+[   50.76] CNC1   DOOR_1_OPEN          
+[   50.76] CNC1   CNC_1_DONE           Part_02_CUBE
+[   50.76] SCHED  TASK                 UNLOAD CNC1
+[   50.76] ROBOT  STATE                IDLE -> PLAN_PATH
+[   50.76] ROBOT  STATE                PLAN_PATH -> MOVE
+[   50.76] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   50.76] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[   54.45] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[   54.45] CNC1   CNC_1_EMPTY          
+[   54.46] ROBOT  STATE                PLAN_PATH -> MOVE
+[   55.97] ROBOT  STATE                MOVE -> PLACE
+[   58.31] ROBOT  STATE                PLACE -> IDLE
+[   58.31] SCHED  TASK                 LOAD CNC1
+[   58.31] ROBOT  STATE                IDLE -> PLAN_PATH
+[   58.32] ROBOT  STATE                PLAN_PATH -> MOVE
+[   60.59] ROBOT  STATE                MOVE -> PICK_RAW
+[   62.39] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[   62.39] ROBOT  STATE                PLAN_PATH -> MOVE
+[   63.15] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   63.15] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[   66.82] ROBOT  START_CYCLE_1        Part_03_CUBE
+[   66.82] ROBOT  STATE                LOAD -> IDLE
+[   68.98] CNC1   MACHINING_START      Part_03_CUBE, 21.6 s
+[   72.62] CNC2   DOOR_2_OPEN          
+[   72.62] CNC2   CNC_2_DONE           Part_01_CYLINDER
+[   72.62] SCHED  TASK                 UNLOAD CNC2
+[   72.62] ROBOT  STATE                IDLE -> PLAN_PATH
+[   72.62] ROBOT  STATE                PLAN_PATH -> MOVE
+[   73.75] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   73.75] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[   77.43] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[   77.43] CNC2   CNC_2_EMPTY          
+[   77.43] ROBOT  STATE                PLAN_PATH -> MOVE
+[   78.19] ROBOT  STATE                MOVE -> PLACE
+[   79.99] ROBOT  STATE                PLACE -> IDLE
+[   79.99] SCHED  TASK                 LOAD CNC2
+[   79.99] ROBOT  STATE                IDLE -> PLAN_PATH
+[   79.99] ROBOT  STATE                PLAN_PATH -> MOVE
+[   82.26] ROBOT  STATE                MOVE -> PICK_RAW
+[   84.62] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[   84.62] ROBOT  STATE                PLAN_PATH -> MOVE
+[   86.13] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   86.13] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[   89.83] ROBOT  START_CYCLE_2        Part_04_CYLINDER
+[   89.83] ROBOT  STATE                LOAD -> IDLE
+[   91.98] CNC2   MACHINING_START      Part_04_CYLINDER, 56.9 s
+[   92.77] CNC1   DOOR_1_OPEN          
+[   92.77] CNC1   CNC_1_DONE           Part_03_CUBE
+[   92.77] SCHED  TASK                 UNLOAD CNC1
+[   92.77] ROBOT  STATE                IDLE -> PLAN_PATH
+[   92.78] ROBOT  STATE                PLAN_PATH -> MOVE
+[   93.90] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   93.90] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[   97.60] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[   97.60] CNC1   CNC_1_EMPTY          
+[   97.60] ROBOT  STATE                PLAN_PATH -> MOVE
+[   99.12] ROBOT  STATE                MOVE -> PLACE
+[  100.91] ROBOT  STATE                PLACE -> IDLE
+[  100.91] SCHED  TASK                 LOAD CNC1
+[  100.91] ROBOT  STATE                IDLE -> PLAN_PATH
+[  100.91] ROBOT  STATE                PLAN_PATH -> MOVE
+[  103.20] ROBOT  STATE                MOVE -> PICK_RAW
+[  105.98] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  105.98] ROBOT  STATE                PLAN_PATH -> MOVE
+[  106.75] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  106.75] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  110.44] ROBOT  START_CYCLE_1        Part_05_CYLINDER
+[  110.44] ROBOT  STATE                LOAD -> IDLE
+[  112.58] CNC1   MACHINING_START      Part_05_CYLINDER, 92.4 s
+[  151.00] CNC2   DOOR_2_OPEN          
+[  151.00] CNC2   CNC_2_DONE           Part_04_CYLINDER
+[  151.00] SCHED  TASK                 UNLOAD CNC2
+[  151.00] ROBOT  STATE                IDLE -> PLAN_PATH
+[  151.01] ROBOT  STATE                PLAN_PATH -> MOVE
+[  152.12] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  152.13] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  155.80] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  155.81] CNC2   CNC_2_EMPTY          
+[  155.81] ROBOT  STATE                PLAN_PATH -> MOVE
+[  156.57] ROBOT  STATE                MOVE -> PLACE
+[  158.94] ROBOT  STATE                PLACE -> IDLE
+[  158.94] SCHED  TASK                 LOAD CNC2
+[  158.94] ROBOT  STATE                IDLE -> PLAN_PATH
+[  158.94] ROBOT  STATE                PLAN_PATH -> MOVE
+[  161.23] ROBOT  STATE                MOVE -> PICK_RAW
+[  163.68] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  163.68] ROBOT  STATE                PLAN_PATH -> MOVE
+[  165.21] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  165.21] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  168.89] ROBOT  START_CYCLE_2        Part_06_CUBE
+[  168.89] ROBOT  STATE                LOAD -> IDLE
+[  171.02] CNC2   MACHINING_START      Part_06_CUBE, 27.4 s
+[  200.65] CNC2   DOOR_2_OPEN          
+[  200.65] CNC2   CNC_2_DONE           Part_06_CUBE
+[  200.65] SCHED  TASK                 UNLOAD CNC2
+[  200.65] ROBOT  STATE                IDLE -> PLAN_PATH
+[  200.65] ROBOT  STATE                PLAN_PATH -> MOVE
+[  200.65] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  200.65] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  204.33] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  204.33] CNC2   CNC_2_EMPTY          
+[  204.34] ROBOT  STATE                PLAN_PATH -> MOVE
+[  205.09] ROBOT  STATE                MOVE -> PLACE
+[  207.14] CNC1   DOOR_1_OPEN          
+[  207.14] CNC1   CNC_1_DONE           Part_05_CYLINDER
+[  207.88] ROBOT  STATE                PLACE -> IDLE
+[  207.88] SCHED  TASK                 UNLOAD CNC1
+[  207.88] ROBOT  STATE                IDLE -> PLAN_PATH
+[  207.89] ROBOT  STATE                PLAN_PATH -> MOVE
+[  209.39] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  209.40] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  213.07] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  213.07] CNC1   CNC_1_EMPTY          
+[  213.07] ROBOT  STATE                PLAN_PATH -> MOVE
+[  214.59] ROBOT  STATE                MOVE -> PLACE
+[  217.03] ROBOT  STATE                PLACE -> IDLE
+[  217.04] SCHED  TASK                 LOAD CNC2
+[  217.04] ROBOT  STATE                IDLE -> PLAN_PATH
+[  217.04] ROBOT  STATE                PLAN_PATH -> MOVE
+[  219.32] ROBOT  STATE                MOVE -> PICK_RAW
+[  221.77] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  221.77] ROBOT  STATE                PLAN_PATH -> MOVE
+[  223.29] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  223.29] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  226.98] ROBOT  START_CYCLE_2        Part_07_CUBE
+[  226.98] ROBOT  STATE                LOAD -> IDLE
+[  226.98] SCHED  TASK                 LOAD CNC1
+[  226.98] ROBOT  STATE                IDLE -> PLAN_PATH
+[  226.98] ROBOT  STATE                PLAN_PATH -> MOVE
+[  228.49] ROBOT  STATE                MOVE -> PICK_RAW
+[  229.08] CNC2   MACHINING_START      Part_07_CUBE, 28.3 s
+[  231.27] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  231.27] ROBOT  STATE                PLAN_PATH -> MOVE
+[  232.03] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  232.03] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  235.74] ROBOT  START_CYCLE_1        Part_08_CYLINDER
+[  235.74] ROBOT  STATE                LOAD -> IDLE
+[  237.88] CNC1   MACHINING_START      Part_08_CYLINDER, 86.3 s
+[  259.54] CNC2   DOOR_2_OPEN          
+[  259.54] CNC2   CNC_2_DONE           Part_07_CUBE
+[  259.54] SCHED  TASK                 UNLOAD CNC2
+[  259.54] ROBOT  STATE                IDLE -> PLAN_PATH
+[  259.54] ROBOT  STATE                PLAN_PATH -> MOVE
+[  260.66] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  260.66] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  264.43] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  264.43] CNC2   CNC_2_EMPTY          
+[  264.43] ROBOT  STATE                PLAN_PATH -> MOVE
+[  265.18] ROBOT  STATE                MOVE -> PLACE
+[  267.61] ROBOT  STATE                PLACE -> IDLE
+[  326.38] CNC1   DOOR_1_OPEN          
+[  326.38] CNC1   CNC_1_DONE           Part_08_CYLINDER
+[  326.38] SCHED  TASK                 UNLOAD CNC1
+[  326.38] ROBOT  STATE                IDLE -> PLAN_PATH
+[  326.38] ROBOT  STATE                PLAN_PATH -> MOVE
+[  327.90] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  327.90] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  331.59] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  331.59] CNC1   CNC_1_EMPTY          
+[  331.59] ROBOT  STATE                PLAN_PATH -> MOVE
+[  333.13] ROBOT  STATE                MOVE -> PLACE
+[  335.92] ROBOT  STATE                PLACE -> IDLE
+[  335.92] ROBOT  STATE                IDLE -> FINISHED
+dynamic controller: 8 parts in 335.9 s  |  robot utilization 40.7 %  |  idle CNC1 104.6 s, CNC2 162.6 s
+======================================================================
+MAIN PROGRAM: running the sequential controller
+[    2.47] PLAN   COLLISION_PREDICTED  CNC1->CNC2
+[    2.65] PLAN   INFO                 PLAN CNC1 -> CNC2 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=1.09), HIGH(blocked,via=2,T=-)
+[    2.74] PLAN   INFO                 PLAN CNC1 -> INPUT : DIRECT  DIRECT(free,via=0,T=0.75)
+[    2.76] PLAN   COLLISION_PREDICTED  CNC1->OUTPUT
+[    2.97] PLAN   INFO                 PLAN CNC1 -> OUTPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(blocked,via=2,T=-)
+[    2.99] PLAN   COLLISION_PREDICTED  CNC2->CNC1
+[    3.45] PLAN   INFO                 PLAN CNC2 -> CNC1 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=1.09), HIGH(blocked,via=2,T=-)
+[    3.48] PLAN   COLLISION_PREDICTED  CNC2->INPUT
+[    3.87] PLAN   INFO                 PLAN CNC2 -> INPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(free,via=1,T=3.68)
+[    3.97] PLAN   INFO                 PLAN CNC2 -> OUTPUT : DIRECT  DIRECT(free,via=0,T=0.75)
+[    4.07] PLAN   INFO                 PLAN INPUT -> CNC1 : DIRECT  DIRECT(free,via=0,T=0.75)
+[    4.10] PLAN   COLLISION_PREDICTED  INPUT->CNC2
+[    4.86] PLAN   INFO                 PLAN INPUT -> CNC2 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(free,via=1,T=5.07)
+[    4.89] PLAN   COLLISION_PREDICTED  INPUT->OUTPUT
+[    5.45] PLAN   INFO                 PLAN INPUT -> OUTPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=2.25), HIGH(free,via=0,T=3.50)
+[    5.48] PLAN   COLLISION_PREDICTED  OUTPUT->CNC1
+[    6.10] PLAN   INFO                 PLAN OUTPUT -> CNC1 : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=2,T=1.50), HIGH(blocked,via=2,T=-)
+[    6.18] PLAN   INFO                 PLAN OUTPUT -> CNC2 : DIRECT  DIRECT(free,via=0,T=0.75)
+[    6.21] PLAN   COLLISION_PREDICTED  OUTPUT->INPUT
+[    6.78] PLAN   INFO                 PLAN OUTPUT -> INPUT : DIRECT+VIA  DIRECT(blocked,via=0,T=-), DIRECT+VIA(free,via=3,T=2.25), HIGH(free,via=0,T=3.50)
+[    0.01] ROBOT  STATE                INIT -> IDLE
+[    0.01] CNC2   CNC_2_EMPTY          
+[    0.01] CNC1   CNC_1_EMPTY          
+[    0.01] SCHED  TASK                 LOAD CNC1
+[    0.01] ROBOT  STATE                IDLE -> PLAN_PATH
+[    0.01] ROBOT  STATE                PLAN_PATH -> MOVE
+[    0.01] ROBOT  STATE                MOVE -> PICK_RAW
+[    2.34] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[    2.34] ROBOT  STATE                PLAN_PATH -> MOVE
+[    3.10] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[    3.10] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[    6.78] ROBOT  START_CYCLE_1        Part_01_CYLINDER
+[    6.78] ROBOT  STATE                LOAD -> IDLE
+[    6.78] SCHED  TASK                 LOAD CNC2
+[    6.78] ROBOT  STATE                IDLE -> PLAN_PATH
+[    6.79] ROBOT  STATE                PLAN_PATH -> MOVE
+[    7.54] ROBOT  STATE                MOVE -> PICK_RAW
+[    8.92] CNC1   MACHINING_START      Part_01_CYLINDER, 60.7 s
+[    9.33] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[    9.34] ROBOT  STATE                PLAN_PATH -> MOVE
+[   10.85] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   10.85] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[   14.54] ROBOT  START_CYCLE_2        Part_02_CUBE
+[   14.54] ROBOT  STATE                LOAD -> IDLE
+[   16.67] CNC2   MACHINING_START      Part_02_CUBE, 31.0 s
+[   49.87] CNC2   DOOR_2_OPEN          
+[   49.87] CNC2   CNC_2_DONE           Part_02_CUBE
+[   71.85] CNC1   DOOR_1_OPEN          
+[   71.85] CNC1   CNC_1_DONE           Part_01_CYLINDER
+[   71.85] SCHED  TASK                 UNLOAD CNC1
+[   71.85] ROBOT  STATE                IDLE -> PLAN_PATH
+[   71.85] ROBOT  STATE                PLAN_PATH -> MOVE
+[   73.05] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   73.05] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[   76.75] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[   76.75] CNC1   CNC_1_EMPTY          
+[   76.75] ROBOT  STATE                PLAN_PATH -> MOVE
+[   78.28] ROBOT  STATE                MOVE -> PLACE
+[   80.62] ROBOT  STATE                PLACE -> IDLE
+[   80.62] SCHED  TASK                 LOAD CNC1
+[   80.62] ROBOT  STATE                IDLE -> PLAN_PATH
+[   80.63] ROBOT  STATE                PLAN_PATH -> MOVE
+[   82.91] ROBOT  STATE                MOVE -> PICK_RAW
+[   84.71] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[   84.71] ROBOT  STATE                PLAN_PATH -> MOVE
+[   85.48] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   85.48] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[   89.16] ROBOT  START_CYCLE_1        Part_03_CUBE
+[   89.16] ROBOT  STATE                LOAD -> IDLE
+[   89.16] SCHED  TASK                 UNLOAD CNC2
+[   89.16] ROBOT  STATE                IDLE -> PLAN_PATH
+[   89.16] ROBOT  STATE                PLAN_PATH -> MOVE
+[   90.27] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[   90.27] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[   91.30] CNC1   MACHINING_START      Part_03_CUBE, 21.6 s
+[   93.97] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[   93.97] CNC2   CNC_2_EMPTY          
+[   93.97] ROBOT  STATE                PLAN_PATH -> MOVE
+[   94.73] ROBOT  STATE                MOVE -> PLACE
+[   96.53] ROBOT  STATE                PLACE -> IDLE
+[   96.53] SCHED  TASK                 LOAD CNC2
+[   96.53] ROBOT  STATE                IDLE -> PLAN_PATH
+[   96.53] ROBOT  STATE                PLAN_PATH -> MOVE
+[   98.81] ROBOT  STATE                MOVE -> PICK_RAW
+[  101.19] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  101.19] ROBOT  STATE                PLAN_PATH -> MOVE
+[  102.71] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  102.72] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  106.40] ROBOT  START_CYCLE_2        Part_04_CYLINDER
+[  106.40] ROBOT  STATE                LOAD -> IDLE
+[  108.54] CNC2   MACHINING_START      Part_04_CYLINDER, 56.9 s
+[  115.09] CNC1   DOOR_1_OPEN          
+[  115.09] CNC1   CNC_1_DONE           Part_03_CUBE
+[  115.09] SCHED  TASK                 UNLOAD CNC1
+[  115.09] ROBOT  STATE                IDLE -> PLAN_PATH
+[  115.09] ROBOT  STATE                PLAN_PATH -> MOVE
+[  116.20] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  116.20] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  119.88] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  119.88] CNC1   CNC_1_EMPTY          
+[  119.88] ROBOT  STATE                PLAN_PATH -> MOVE
+[  121.41] ROBOT  STATE                MOVE -> PLACE
+[  123.21] ROBOT  STATE                PLACE -> IDLE
+[  123.21] SCHED  TASK                 LOAD CNC1
+[  123.21] ROBOT  STATE                IDLE -> PLAN_PATH
+[  123.21] ROBOT  STATE                PLAN_PATH -> MOVE
+[  125.49] ROBOT  STATE                MOVE -> PICK_RAW
+[  128.27] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  128.28] ROBOT  STATE                PLAN_PATH -> MOVE
+[  129.04] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  129.04] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  132.77] ROBOT  START_CYCLE_1        Part_05_CYLINDER
+[  132.77] ROBOT  STATE                LOAD -> IDLE
+[  134.92] CNC1   MACHINING_START      Part_05_CYLINDER, 92.4 s
+[  167.61] CNC2   DOOR_2_OPEN          
+[  167.61] CNC2   CNC_2_DONE           Part_04_CYLINDER
+[  167.61] SCHED  TASK                 UNLOAD CNC2
+[  167.61] ROBOT  STATE                IDLE -> PLAN_PATH
+[  167.61] ROBOT  STATE                PLAN_PATH -> MOVE
+[  168.72] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  168.72] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  172.41] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  172.41] CNC2   CNC_2_EMPTY          
+[  172.42] ROBOT  STATE                PLAN_PATH -> MOVE
+[  173.17] ROBOT  STATE                MOVE -> PLACE
+[  175.54] ROBOT  STATE                PLACE -> IDLE
+[  175.54] SCHED  TASK                 LOAD CNC2
+[  175.54] ROBOT  STATE                IDLE -> PLAN_PATH
+[  175.55] ROBOT  STATE                PLAN_PATH -> MOVE
+[  177.82] ROBOT  STATE                MOVE -> PICK_RAW
+[  180.25] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  180.25] ROBOT  STATE                PLAN_PATH -> MOVE
+[  181.78] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  181.78] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  185.47] ROBOT  START_CYCLE_2        Part_06_CUBE
+[  185.47] ROBOT  STATE                LOAD -> IDLE
+[  187.63] CNC2   MACHINING_START      Part_06_CUBE, 27.4 s
+[  217.24] CNC2   DOOR_2_OPEN          
+[  217.24] CNC2   CNC_2_DONE           Part_06_CUBE
+[  229.51] CNC1   DOOR_1_OPEN          
+[  229.51] CNC1   CNC_1_DONE           Part_05_CYLINDER
+[  229.51] SCHED  TASK                 UNLOAD CNC1
+[  229.51] ROBOT  STATE                IDLE -> PLAN_PATH
+[  229.52] ROBOT  STATE                PLAN_PATH -> MOVE
+[  230.63] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  230.63] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  234.31] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  234.31] CNC1   CNC_1_EMPTY          
+[  234.31] ROBOT  STATE                PLAN_PATH -> MOVE
+[  235.83] ROBOT  STATE                MOVE -> PLACE
+[  238.62] ROBOT  STATE                PLACE -> IDLE
+[  238.62] SCHED  TASK                 LOAD CNC1
+[  238.62] ROBOT  STATE                IDLE -> PLAN_PATH
+[  238.63] ROBOT  STATE                PLAN_PATH -> MOVE
+[  240.90] ROBOT  STATE                MOVE -> PICK_RAW
+[  243.35] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  243.35] ROBOT  STATE                PLAN_PATH -> MOVE
+[  244.11] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  244.11] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  247.81] ROBOT  START_CYCLE_1        Part_07_CUBE
+[  247.81] ROBOT  STATE                LOAD -> IDLE
+[  247.81] SCHED  TASK                 UNLOAD CNC2
+[  247.81] ROBOT  STATE                IDLE -> PLAN_PATH
+[  247.82] ROBOT  STATE                PLAN_PATH -> MOVE
+[  248.93] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  248.93] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  249.92] CNC1   MACHINING_START      Part_07_CUBE, 28.3 s
+[  252.62] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  252.62] CNC2   CNC_2_EMPTY          
+[  252.62] ROBOT  STATE                PLAN_PATH -> MOVE
+[  253.38] ROBOT  STATE                MOVE -> PLACE
+[  255.81] ROBOT  STATE                PLACE -> IDLE
+[  255.81] SCHED  TASK                 LOAD CNC2
+[  255.81] ROBOT  STATE                IDLE -> PLAN_PATH
+[  255.82] ROBOT  STATE                PLAN_PATH -> MOVE
+[  258.10] ROBOT  STATE                MOVE -> PICK_RAW
+[  260.90] ROBOT  STATE                PICK_RAW -> PLAN_PATH
+[  260.90] ROBOT  STATE                PLAN_PATH -> MOVE
+[  262.41] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  262.41] ROBOT  STATE                WAIT_DOOR_OPEN -> LOAD
+[  266.12] ROBOT  START_CYCLE_2        Part_08_CYLINDER
+[  266.12] ROBOT  STATE                LOAD -> IDLE
+[  268.31] CNC2   MACHINING_START      Part_08_CYLINDER, 86.3 s
+[  280.39] CNC1   DOOR_1_OPEN          
+[  280.39] CNC1   CNC_1_DONE           Part_07_CUBE
+[  280.39] SCHED  TASK                 UNLOAD CNC1
+[  280.39] ROBOT  STATE                IDLE -> PLAN_PATH
+[  280.39] ROBOT  STATE                PLAN_PATH -> MOVE
+[  281.50] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  281.50] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  285.17] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  285.17] CNC1   CNC_1_EMPTY          
+[  285.18] ROBOT  STATE                PLAN_PATH -> MOVE
+[  286.69] ROBOT  STATE                MOVE -> PLACE
+[  289.13] ROBOT  STATE                PLACE -> IDLE
+[  356.82] CNC2   DOOR_2_OPEN          
+[  356.82] CNC2   CNC_2_DONE           Part_08_CYLINDER
+[  356.82] SCHED  TASK                 UNLOAD CNC2
+[  356.82] ROBOT  STATE                IDLE -> PLAN_PATH
+[  356.82] ROBOT  STATE                PLAN_PATH -> MOVE
+[  357.58] ROBOT  STATE                MOVE -> WAIT_DOOR_OPEN
+[  357.58] ROBOT  STATE                WAIT_DOOR_OPEN -> UNLOAD
+[  361.26] ROBOT  STATE                UNLOAD -> PLAN_PATH
+[  361.26] CNC2   CNC_2_EMPTY          
+[  361.27] ROBOT  STATE                PLAN_PATH -> MOVE
+[  362.02] ROBOT  STATE                MOVE -> PLACE
+[  364.84] ROBOT  STATE                PLACE -> IDLE
+[  364.84] ROBOT  STATE                IDLE -> FINISHED
+sequential controller: 8 parts in 364.8 s  |  robot utilization 37.8 %  |  idle CNC1 161.8 s, CNC2 163.2 s
+# Dynamic (event-driven) vs. sequential controller
+
+| Metric | Dynamic | Sequential | Note |
+|---|---|---|---|
+| Parts finished | 8 | 8 |  |
+| Makespan [s] | 335.9 | 364.8 | lower is better |
+| Cycle time per part [s] | 42.0 | 45.6 | lower is better |
+| Robot utilization [%] | 40.7 | 37.8 |  |
+| CNC1 idle [s] | 104.6 | 161.8 | lower is better |
+| CNC2 idle [s] | 162.6 | 163.2 | lower is better |
+| CNC1 utilization [%] | 68.9 | 55.7 |  |
+| CNC2 utilization [%] | 51.6 | 55.3 |  |
+
+Makespan reduction with the dynamic controller: **7.9 %**
+MAIN PROGRAM finished (8 parts, same job for both controllers)
+
+Makespan:          dynamic 335.9 s   |   sequential 364.8 s   (7.9 % shorter)
+Robot utilization: dynamic 40.7 %   |   sequential 37.8 %
+CNC1 idle:         dynamic 104.6 s   |   sequential 161.8 s
+CNC2 idle:         dynamic 162.6 s   |   sequential 163.2 s
+
+Details: results/comparison.md
