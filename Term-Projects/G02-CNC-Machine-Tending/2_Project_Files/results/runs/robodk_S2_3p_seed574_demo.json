@@ -1,0 +1,666 @@
+{
+ "scenario": 2,
+ "seed": 574,
+ "demo": true,
+ "backend": "robodk",
+ "config": {
+  "op10": 45.0,
+  "op10_rework": 20.0,
+  "op20": 40.0,
+  "dev_mean": 0.005,
+  "dev_sigma": 0.01,
+  "rework_sigma": 0.008,
+  "tol": 0.02
+ },
+ "kpis": {
+  "scenario": 2,
+  "parts": 3,
+  "makespan_s": 250.0,
+  "shipped": 1,
+  "good_shipped": 1,
+  "defective_shipped": 0,
+  "rejected": 2,
+  "reworked": 0,
+  "rework_saved": 0,
+  "first_pass": {
+   "GOOD": 1,
+   "REWORK": 2,
+   "SCRAP": 0
+  },
+  "good_per_hour": 14.4,
+  "shipped_per_hour": 14.4,
+  "cycle_time_s": null,
+  "time_per_good_part_s": 249.97,
+  "scrap_rate": 0.6667,
+  "yield_good": 0.3333,
+  "lathe_util": 0.5401,
+  "lathe_rework_share": 0.0,
+  "vmc_util": 0.16,
+  "time_per_part_s": 83.32,
+  "lathe_done_waiting_s": 22.7,
+  "lathe_empty_s": 92.3,
+  "vmc_done_waiting_s": 82.1,
+  "vmc_empty_s": 127.9,
+  "lathe_wait_robot": 0.0907,
+  "lathe_idle": 0.3692,
+  "vmc_wait_robot": 0.3284,
+  "vmc_idle": 0.5116,
+  "inspect_s_per_part": 11.31,
+  "robot_states_s": {
+   "VMC swap": 26.5,
+   "done": 0.0,
+   "home": 0.8,
+   "idle": 0.6,
+   "inspect": 33.9,
+   "lathe swap": 62.9,
+   "pick infeed": 18.4,
+   "place outfeed": 5.5,
+   "place reject": 14.6,
+   "start": 0.3,
+   "to VMC": 9.7,
+   "to lathe": 13.2,
+   "wait Lathe": 63.7
+  },
+  "measurements": 3,
+  "tray_max_used": 0
+ },
+ "parts": [
+  {
+   "id": 1,
+   "dev_first": 0.006,
+   "dev_rework": null,
+   "final_dev": 0.006,
+   "in_tolerance": true,
+   "rework_count": 0,
+   "ops": [
+    "OP10",
+    "OP20"
+   ],
+   "destination": "outfeed",
+   "state": "finished",
+   "correction": null,
+   "measurements": [
+    {
+     "t": 1800.686,
+     "readings": [
+      48.0077,
+      48.0056,
+      48.0049
+     ],
+     "mean": 48.006,
+     "decision": "GOOD",
+     "after_rework": false,
+     "reason": "in tolerance (+0.0060 mm)"
+    }
+   ],
+   "t_in": 1708.06,
+   "t_out": 1951.78
+  },
+  {
+   "id": 2,
+   "dev_first": 0.032,
+   "dev_rework": null,
+   "final_dev": 0.032,
+   "in_tolerance": false,
+   "rework_count": 0,
+   "ops": [
+    "OP10"
+   ],
+   "destination": "reject",
+   "state": "scrap",
+   "correction": null,
+   "measurements": [
+    {
+     "t": 1863.139,
+     "readings": [
+      48.0339,
+      48.0325,
+      48.0303
+     ],
+     "mean": 48.0322,
+     "decision": "SCRAP",
+     "after_rework": false,
+     "reason": "oversize +0.0322 mm, no rework in scenario 2"
+    }
+   ],
+   "t_in": 1730.49,
+   "t_out": 1871.88
+  },
+  {
+   "id": 3,
+   "dev_first": 0.029,
+   "dev_rework": null,
+   "final_dev": 0.029,
+   "in_tolerance": false,
+   "rework_count": 0,
+   "ops": [
+    "OP10"
+   ],
+   "destination": "reject",
+   "state": "scrap",
+   "correction": null,
+   "measurements": [
+    {
+     "t": 1921.641,
+     "readings": [
+      48.0302,
+      48.029,
+      48.0273
+     ],
+     "mean": 48.0288,
+     "decision": "SCRAP",
+     "after_rework": false,
+     "reason": "oversize +0.0288 mm, no rework in scenario 2"
+    }
+   ],
+   "t_in": 1825.33,
+   "t_out": 1928.1
+  }
+ ],
+ "timelines": {
+  "Lathe": [
+   [
+    1704.06,
+    1725.82,
+    "EMPTY"
+   ],
+   [
+    1725.82,
+    1770.82,
+    "RUNNING"
+   ],
+   [
+    1770.82,
+    1777.91,
+    "DONE"
+   ],
+   [
+    1777.91,
+    1789.84,
+    "EMPTY"
+   ],
+   [
+    1789.84,
+    1834.84,
+    "RUNNING"
+   ],
+   [
+    1834.84,
+    1843.1,
+    "DONE"
+   ],
+   [
+    1843.1,
+    1854.43,
+    "EMPTY"
+   ],
+   [
+    1854.43,
+    1899.43,
+    "RUNNING"
+   ],
+   [
+    1899.43,
+    1906.76,
+    "DONE"
+   ],
+   [
+    1906.76,
+    1954.03,
+    "EMPTY"
+   ]
+  ],
+  "VMC": [
+   [
+    1704.06,
+    1819.93,
+    "EMPTY"
+   ],
+   [
+    1819.93,
+    1859.93,
+    "RUNNING"
+   ],
+   [
+    1859.93,
+    1942.01,
+    "DONE"
+   ],
+   [
+    1942.01,
+    1954.03,
+    "EMPTY"
+   ]
+  ],
+  "Robot": [
+   [
+    1704.06,
+    1704.61,
+    "idle"
+   ],
+   [
+    1704.61,
+    1704.89,
+    "start"
+   ],
+   [
+    1704.89,
+    1709.74,
+    "pick infeed"
+   ],
+   [
+    1709.74,
+    1713.33,
+    "to lathe"
+   ],
+   [
+    1713.33,
+    1725.85,
+    "lathe swap"
+   ],
+   [
+    1725.85,
+    1732.45,
+    "pick infeed"
+   ],
+   [
+    1732.45,
+    1734.6,
+    "to lathe"
+   ],
+   [
+    1734.6,
+    1771.17,
+    "wait Lathe"
+   ],
+   [
+    1771.17,
+    1789.89,
+    "lathe swap"
+   ],
+   [
+    1789.89,
+    1802.44,
+    "inspect"
+   ],
+   [
+    1802.44,
+    1806.59,
+    "to VMC"
+   ],
+   [
+    1806.59,
+    1820.21,
+    "VMC swap"
+   ],
+   [
+    1820.21,
+    1827.14,
+    "pick infeed"
+   ],
+   [
+    1827.14,
+    1829.44,
+    "to lathe"
+   ],
+   [
+    1829.44,
+    1835.43,
+    "wait Lathe"
+   ],
+   [
+    1835.43,
+    1854.44,
+    "lathe swap"
+   ],
+   [
+    1854.44,
+    1864.95,
+    "inspect"
+   ],
+   [
+    1864.95,
+    1873.4,
+    "place reject"
+   ],
+   [
+    1873.4,
+    1878.54,
+    "to lathe"
+   ],
+   [
+    1878.54,
+    1899.69,
+    "wait Lathe"
+   ],
+   [
+    1899.69,
+    1912.33,
+    "lathe swap"
+   ],
+   [
+    1912.33,
+    1923.19,
+    "inspect"
+   ],
+   [
+    1923.19,
+    1929.32,
+    "place reject"
+   ],
+   [
+    1929.32,
+    1934.88,
+    "to VMC"
+   ],
+   [
+    1934.88,
+    1947.78,
+    "VMC swap"
+   ],
+   [
+    1947.78,
+    1953.24,
+    "place outfeed"
+   ],
+   [
+    1953.24,
+    1954.03,
+    "home"
+   ],
+   [
+    1954.03,
+    1954.03,
+    "done"
+   ]
+  ]
+ },
+ "events": [
+  {
+   "t": 1713.326,
+   "src": "Lathe",
+   "ev": "door_open"
+  },
+  {
+   "t": 1716.189,
+   "src": "Lathe",
+   "ev": "robot_in"
+  },
+  {
+   "t": 1719.041,
+   "src": "Lathe",
+   "ev": "loaded",
+   "part": 1
+  },
+  {
+   "t": 1723.154,
+   "src": "Lathe",
+   "ev": "robot_out"
+  },
+  {
+   "t": 1723.154,
+   "src": "Lathe",
+   "ev": "door_closed"
+  },
+  {
+   "t": 1725.816,
+   "src": "Lathe",
+   "ev": "cycle_start",
+   "part": 1,
+   "program": "OP10",
+   "duration": 45.0
+  },
+  {
+   "t": 1770.816,
+   "src": "Lathe",
+   "ev": "cycle_done",
+   "part": 1,
+   "program": "OP10"
+  },
+  {
+   "t": 1771.171,
+   "src": "Lathe",
+   "ev": "door_open"
+  },
+  {
+   "t": 1773.885,
+   "src": "Lathe",
+   "ev": "robot_in"
+  },
+  {
+   "t": 1777.913,
+   "src": "Lathe",
+   "ev": "unloaded",
+   "part": 1
+  },
+  {
+   "t": 1783.046,
+   "src": "Lathe",
+   "ev": "loaded",
+   "part": 2
+  },
+  {
+   "t": 1787.251,
+   "src": "Lathe",
+   "ev": "robot_out"
+  },
+  {
+   "t": 1787.254,
+   "src": "Lathe",
+   "ev": "door_closed"
+  },
+  {
+   "t": 1789.84,
+   "src": "Lathe",
+   "ev": "cycle_start",
+   "part": 2,
+   "program": "OP10",
+   "duration": 45.0
+  },
+  {
+   "t": 1800.686,
+   "src": "gauge",
+   "ev": "measured",
+   "part": 1,
+   "mean": 48.006,
+   "decision": "GOOD",
+   "reason": "in tolerance (+0.0060 mm)"
+  },
+  {
+   "t": 1806.59,
+   "src": "VMC",
+   "ev": "door_open"
+  },
+  {
+   "t": 1809.637,
+   "src": "VMC",
+   "ev": "robot_in"
+  },
+  {
+   "t": 1812.891,
+   "src": "VMC",
+   "ev": "loaded",
+   "part": 1
+  },
+  {
+   "t": 1817.09,
+   "src": "VMC",
+   "ev": "robot_out"
+  },
+  {
+   "t": 1817.09,
+   "src": "VMC",
+   "ev": "door_closed"
+  },
+  {
+   "t": 1819.933,
+   "src": "VMC",
+   "ev": "cycle_start",
+   "part": 1,
+   "program": "OP20",
+   "duration": 40.0
+  },
+  {
+   "t": 1834.84,
+   "src": "Lathe",
+   "ev": "cycle_done",
+   "part": 2,
+   "program": "OP10"
+  },
+  {
+   "t": 1835.669,
+   "src": "Lathe",
+   "ev": "door_open"
+  },
+  {
+   "t": 1838.782,
+   "src": "Lathe",
+   "ev": "robot_in"
+  },
+  {
+   "t": 1843.096,
+   "src": "Lathe",
+   "ev": "unloaded",
+   "part": 2
+  },
+  {
+   "t": 1847.241,
+   "src": "Lathe",
+   "ev": "loaded",
+   "part": 3
+  },
+  {
+   "t": 1851.649,
+   "src": "Lathe",
+   "ev": "robot_out"
+  },
+  {
+   "t": 1851.652,
+   "src": "Lathe",
+   "ev": "door_closed"
+  },
+  {
+   "t": 1854.43,
+   "src": "Lathe",
+   "ev": "cycle_start",
+   "part": 3,
+   "program": "OP10",
+   "duration": 45.0
+  },
+  {
+   "t": 1859.933,
+   "src": "VMC",
+   "ev": "cycle_done",
+   "part": 1,
+   "program": "OP20"
+  },
+  {
+   "t": 1863.139,
+   "src": "gauge",
+   "ev": "measured",
+   "part": 2,
+   "mean": 48.0322,
+   "decision": "SCRAP",
+   "reason": "oversize +0.0322 mm, no rework in scenario 2"
+  },
+  {
+   "t": 1871.884,
+   "src": "reject",
+   "ev": "rejected",
+   "part": 2
+  },
+  {
+   "t": 1899.43,
+   "src": "Lathe",
+   "ev": "cycle_done",
+   "part": 3,
+   "program": "OP10"
+  },
+  {
+   "t": 1899.927,
+   "src": "Lathe",
+   "ev": "door_open"
+  },
+  {
+   "t": 1902.78,
+   "src": "Lathe",
+   "ev": "robot_in"
+  },
+  {
+   "t": 1906.756,
+   "src": "Lathe",
+   "ev": "unloaded",
+   "part": 3
+  },
+  {
+   "t": 1909.674,
+   "src": "Lathe",
+   "ev": "robot_out"
+  },
+  {
+   "t": 1909.677,
+   "src": "Lathe",
+   "ev": "door_closed"
+  },
+  {
+   "t": 1921.641,
+   "src": "gauge",
+   "ev": "measured",
+   "part": 3,
+   "mean": 48.0288,
+   "decision": "SCRAP",
+   "reason": "oversize +0.0288 mm, no rework in scenario 2"
+  },
+  {
+   "t": 1928.097,
+   "src": "reject",
+   "ev": "rejected",
+   "part": 3
+  },
+  {
+   "t": 1934.882,
+   "src": "VMC",
+   "ev": "door_open"
+  },
+  {
+   "t": 1937.527,
+   "src": "VMC",
+   "ev": "robot_in"
+  },
+  {
+   "t": 1942.012,
+   "src": "VMC",
+   "ev": "unloaded",
+   "part": 1
+  },
+  {
+   "t": 1944.72,
+   "src": "VMC",
+   "ev": "robot_out"
+  },
+  {
+   "t": 1944.72,
+   "src": "VMC",
+   "ev": "door_closed"
+  },
+  {
+   "t": 1951.782,
+   "src": "outfeed",
+   "ev": "shipped",
+   "part": 1,
+   "in_tolerance": true
+  }
+ ],
+ "backend_report": {
+  "sim_speed": 3.0,
+  "moves": 78,
+  "via_moves": 7,
+  "station_vs_model_mm": 0.0,
+  "ik_vs_model_deg": 0.0,
+  "sensor_readings": 9,
+  "sensor_collision_hits": 9,
+  "sensor_disagreements": 0,
+  "max_seat_error_mm": 0.0
+ },
+ "wall_time_s": 83.3
+}
