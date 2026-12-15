@@ -46,3 +46,5 @@ To repeat the demonstration, wait for the current run to finish and start again 
 
 Run **Reset\_Cell**, then double-click **Run\_Interlock\_Test** in the **Run** folder. Watch the yellow conveyor's loading position. R1 should hold the next transfer while that position is occupied and resume once it clears.
 
+## Submission
+Final term project submission for MECE574 - Fall 2026.
