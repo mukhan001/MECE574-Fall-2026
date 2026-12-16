@@ -1,0 +1,54 @@
+{
+ "UR5e": {
+  "targets": 2130,
+  "reachable": 2130,
+  "max_extension": 0.980051453605964,
+  "over_90": 24.0,
+  "mean_extension": 0.6944768996568945,
+  "min_wrist_to_J1": 276.9041808482505,
+  "payload": 5.0,
+  "payload_margin": 4.921259842519685,
+  "reach": 850,
+  "mass": 20.6,
+  "speed": 180
+ },
+ "UR16e": {
+  "targets": 2130,
+  "reachable": 2130,
+  "max_extension": 0.9252409734807664,
+  "over_90": 8.0,
+  "mean_extension": 0.6448491649414768,
+  "min_wrist_to_J1": 239.69328881566094,
+  "payload": 16.0,
+  "payload_margin": 15.748031496062993,
+  "reach": 900,
+  "mass": 33.1,
+  "speed": 120
+ },
+ "UR10": {
+  "targets": 2130,
+  "reachable": 2130,
+  "max_extension": 0.675850717265996,
+  "over_90": 0.0,
+  "mean_extension": 0.47938805619417174,
+  "min_wrist_to_J1": 248.63005507696138,
+  "payload": 10.0,
+  "payload_margin": 9.84251968503937,
+  "reach": 1300,
+  "mass": 28.9,
+  "speed": 120
+ },
+ "UR10e": {
+  "targets": 2130,
+  "reachable": 2130,
+  "max_extension": 0.6550323260850955,
+  "over_90": 0.0,
+  "mean_extension": 0.4565265272425026,
+  "min_wrist_to_J1": 239.693288815661,
+  "payload": 12.5,
+  "payload_margin": 12.303149606299213,
+  "reach": 1300,
+  "mass": 33.5,
+  "speed": 120
+ }
+}
