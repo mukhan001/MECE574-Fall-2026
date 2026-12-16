@@ -1,0 +1,842 @@
+solid s
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 95.000
+vertex -14.000 5.000 95.000
+vertex -8.000 5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 95.000
+vertex -8.000 5.000 95.000
+vertex -8.000 -5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 155.000
+vertex -8.000 -5.000 155.000
+vertex -8.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 155.000
+vertex -8.000 5.000 155.000
+vertex -14.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 95.000
+vertex -8.000 -5.000 95.000
+vertex -8.000 -5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 95.000
+vertex -8.000 -5.000 155.000
+vertex -14.000 -5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 5.000 95.000
+vertex -14.000 5.000 155.000
+vertex -8.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 5.000 95.000
+vertex -8.000 5.000 155.000
+vertex -8.000 5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 95.000
+vertex -14.000 -5.000 155.000
+vertex -14.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -14.000 -5.000 95.000
+vertex -14.000 5.000 155.000
+vertex -14.000 5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -8.000 -5.000 95.000
+vertex -8.000 5.000 95.000
+vertex -8.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -8.000 -5.000 95.000
+vertex -8.000 5.000 155.000
+vertex -8.000 -5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 95.000
+vertex 8.000 5.000 95.000
+vertex 14.000 5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 95.000
+vertex 14.000 5.000 95.000
+vertex 14.000 -5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 155.000
+vertex 14.000 -5.000 155.000
+vertex 14.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 155.000
+vertex 14.000 5.000 155.000
+vertex 8.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 95.000
+vertex 14.000 -5.000 95.000
+vertex 14.000 -5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 95.000
+vertex 14.000 -5.000 155.000
+vertex 8.000 -5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 5.000 95.000
+vertex 8.000 5.000 155.000
+vertex 14.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 5.000 95.000
+vertex 14.000 5.000 155.000
+vertex 14.000 5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 95.000
+vertex 8.000 -5.000 155.000
+vertex 8.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.000 -5.000 95.000
+vertex 8.000 5.000 155.000
+vertex 8.000 5.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 14.000 -5.000 95.000
+vertex 14.000 5.000 95.000
+vertex 14.000 5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 14.000 -5.000 95.000
+vertex 14.000 5.000 155.000
+vertex 14.000 -5.000 155.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 32.000 0.000 0.000
+vertex 30.910 8.282 0.000
+vertex 30.910 8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 32.000 0.000 0.000
+vertex 30.910 8.282 95.000
+vertex 32.000 0.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 32.000 0.000 95.000
+vertex 30.910 8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 30.910 8.282 0.000
+vertex 32.000 0.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 30.910 8.282 0.000
+vertex 27.713 16.000 0.000
+vertex 27.713 16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 30.910 8.282 0.000
+vertex 27.713 16.000 95.000
+vertex 30.910 8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 30.910 8.282 95.000
+vertex 27.713 16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 27.713 16.000 0.000
+vertex 30.910 8.282 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 27.713 16.000 0.000
+vertex 22.627 22.627 0.000
+vertex 22.627 22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 27.713 16.000 0.000
+vertex 22.627 22.627 95.000
+vertex 27.713 16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 27.713 16.000 95.000
+vertex 22.627 22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 22.627 22.627 0.000
+vertex 27.713 16.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 22.627 22.627 0.000
+vertex 16.000 27.713 0.000
+vertex 16.000 27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 22.627 22.627 0.000
+vertex 16.000 27.713 95.000
+vertex 22.627 22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 22.627 22.627 95.000
+vertex 16.000 27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 16.000 27.713 0.000
+vertex 22.627 22.627 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 16.000 27.713 0.000
+vertex 8.282 30.910 0.000
+vertex 8.282 30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 16.000 27.713 0.000
+vertex 8.282 30.910 95.000
+vertex 16.000 27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 16.000 27.713 95.000
+vertex 8.282 30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 8.282 30.910 0.000
+vertex 16.000 27.713 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.282 30.910 0.000
+vertex 0.000 32.000 0.000
+vertex 0.000 32.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.282 30.910 0.000
+vertex 0.000 32.000 95.000
+vertex 8.282 30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 8.282 30.910 95.000
+vertex 0.000 32.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 0.000 32.000 0.000
+vertex 8.282 30.910 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 32.000 0.000
+vertex -8.282 30.910 0.000
+vertex -8.282 30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 32.000 0.000
+vertex -8.282 30.910 95.000
+vertex 0.000 32.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 0.000 32.000 95.000
+vertex -8.282 30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -8.282 30.910 0.000
+vertex 0.000 32.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -8.282 30.910 0.000
+vertex -16.000 27.713 0.000
+vertex -16.000 27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -8.282 30.910 0.000
+vertex -16.000 27.713 95.000
+vertex -8.282 30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -8.282 30.910 95.000
+vertex -16.000 27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -16.000 27.713 0.000
+vertex -8.282 30.910 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -16.000 27.713 0.000
+vertex -22.627 22.627 0.000
+vertex -22.627 22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -16.000 27.713 0.000
+vertex -22.627 22.627 95.000
+vertex -16.000 27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -16.000 27.713 95.000
+vertex -22.627 22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -22.627 22.627 0.000
+vertex -16.000 27.713 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -22.627 22.627 0.000
+vertex -27.713 16.000 0.000
+vertex -27.713 16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -22.627 22.627 0.000
+vertex -27.713 16.000 95.000
+vertex -22.627 22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -22.627 22.627 95.000
+vertex -27.713 16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -27.713 16.000 0.000
+vertex -22.627 22.627 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -27.713 16.000 0.000
+vertex -30.910 8.282 0.000
+vertex -30.910 8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -27.713 16.000 0.000
+vertex -30.910 8.282 95.000
+vertex -27.713 16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -27.713 16.000 95.000
+vertex -30.910 8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -30.910 8.282 0.000
+vertex -27.713 16.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -30.910 8.282 0.000
+vertex -32.000 0.000 0.000
+vertex -32.000 0.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -30.910 8.282 0.000
+vertex -32.000 0.000 95.000
+vertex -30.910 8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -30.910 8.282 95.000
+vertex -32.000 0.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -32.000 0.000 0.000
+vertex -30.910 8.282 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -32.000 0.000 0.000
+vertex -30.910 -8.282 0.000
+vertex -30.910 -8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -32.000 0.000 0.000
+vertex -30.910 -8.282 95.000
+vertex -32.000 0.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -32.000 0.000 95.000
+vertex -30.910 -8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -30.910 -8.282 0.000
+vertex -32.000 0.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -30.910 -8.282 0.000
+vertex -27.713 -16.000 0.000
+vertex -27.713 -16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -30.910 -8.282 0.000
+vertex -27.713 -16.000 95.000
+vertex -30.910 -8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -30.910 -8.282 95.000
+vertex -27.713 -16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -27.713 -16.000 0.000
+vertex -30.910 -8.282 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -27.713 -16.000 0.000
+vertex -22.627 -22.627 0.000
+vertex -22.627 -22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -27.713 -16.000 0.000
+vertex -22.627 -22.627 95.000
+vertex -27.713 -16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -27.713 -16.000 95.000
+vertex -22.627 -22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -22.627 -22.627 0.000
+vertex -27.713 -16.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -22.627 -22.627 0.000
+vertex -16.000 -27.713 0.000
+vertex -16.000 -27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -22.627 -22.627 0.000
+vertex -16.000 -27.713 95.000
+vertex -22.627 -22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -22.627 -22.627 95.000
+vertex -16.000 -27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -16.000 -27.713 0.000
+vertex -22.627 -22.627 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -16.000 -27.713 0.000
+vertex -8.282 -30.910 0.000
+vertex -8.282 -30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -16.000 -27.713 0.000
+vertex -8.282 -30.910 95.000
+vertex -16.000 -27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -16.000 -27.713 95.000
+vertex -8.282 -30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -8.282 -30.910 0.000
+vertex -16.000 -27.713 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -8.282 -30.910 0.000
+vertex -0.000 -32.000 0.000
+vertex -0.000 -32.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -8.282 -30.910 0.000
+vertex -0.000 -32.000 95.000
+vertex -8.282 -30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -8.282 -30.910 95.000
+vertex -0.000 -32.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex -0.000 -32.000 0.000
+vertex -8.282 -30.910 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -0.000 -32.000 0.000
+vertex 8.282 -30.910 0.000
+vertex 8.282 -30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -0.000 -32.000 0.000
+vertex 8.282 -30.910 95.000
+vertex -0.000 -32.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex -0.000 -32.000 95.000
+vertex 8.282 -30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 8.282 -30.910 0.000
+vertex -0.000 -32.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.282 -30.910 0.000
+vertex 16.000 -27.713 0.000
+vertex 16.000 -27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 8.282 -30.910 0.000
+vertex 16.000 -27.713 95.000
+vertex 8.282 -30.910 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 8.282 -30.910 95.000
+vertex 16.000 -27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 16.000 -27.713 0.000
+vertex 8.282 -30.910 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 16.000 -27.713 0.000
+vertex 22.627 -22.627 0.000
+vertex 22.627 -22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 16.000 -27.713 0.000
+vertex 22.627 -22.627 95.000
+vertex 16.000 -27.713 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 16.000 -27.713 95.000
+vertex 22.627 -22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 22.627 -22.627 0.000
+vertex 16.000 -27.713 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 22.627 -22.627 0.000
+vertex 27.713 -16.000 0.000
+vertex 27.713 -16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 22.627 -22.627 0.000
+vertex 27.713 -16.000 95.000
+vertex 22.627 -22.627 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 22.627 -22.627 95.000
+vertex 27.713 -16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 27.713 -16.000 0.000
+vertex 22.627 -22.627 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 27.713 -16.000 0.000
+vertex 30.910 -8.282 0.000
+vertex 30.910 -8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 27.713 -16.000 0.000
+vertex 30.910 -8.282 95.000
+vertex 27.713 -16.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 27.713 -16.000 95.000
+vertex 30.910 -8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 30.910 -8.282 0.000
+vertex 27.713 -16.000 0.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 30.910 -8.282 0.000
+vertex 32.000 0.000 0.000
+vertex 32.000 0.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 30.910 -8.282 0.000
+vertex 32.000 0.000 95.000
+vertex 30.910 -8.282 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 95.000
+vertex 30.910 -8.282 95.000
+vertex 32.000 0.000 95.000
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.000 0.000 0.000
+vertex 32.000 0.000 0.000
+vertex 30.910 -8.282 0.000
+endloop
+endfacet
+endsolid s

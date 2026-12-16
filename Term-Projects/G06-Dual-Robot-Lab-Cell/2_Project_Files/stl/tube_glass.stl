@@ -1,0 +1,674 @@
+solid s
+facet normal 0 0 0
+outer loop
+vertex 6.50 0.00 28.00
+vertex 6.01 2.49 28.00
+vertex 6.01 2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6.50 0.00 28.00
+vertex 6.01 2.49 105.00
+vertex 6.50 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 6.50 0.00 105.00
+vertex 6.01 2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 6.01 2.49 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 6.01 2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 6.01 2.49 28.00
+vertex 6.50 0.00 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6.01 2.49 28.00
+vertex 4.60 4.60 28.00
+vertex 4.60 4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6.01 2.49 28.00
+vertex 4.60 4.60 105.00
+vertex 6.01 2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 6.01 2.49 105.00
+vertex 4.60 4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 4.60 4.60 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 4.60 4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 4.60 4.60 28.00
+vertex 6.01 2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 4.60 4.60 28.00
+vertex 2.49 6.01 28.00
+vertex 2.49 6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 4.60 4.60 28.00
+vertex 2.49 6.01 105.00
+vertex 4.60 4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 4.60 4.60 105.00
+vertex 2.49 6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 2.49 6.01 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 2.49 6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 2.49 6.01 28.00
+vertex 4.60 4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.49 6.01 28.00
+vertex 0.00 6.50 28.00
+vertex 0.00 6.50 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.49 6.01 28.00
+vertex 0.00 6.50 105.00
+vertex 2.49 6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 2.49 6.01 105.00
+vertex 0.00 6.50 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 0.00 6.50 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 0.00 6.50 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 6.50 28.00
+vertex 2.49 6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 6.50 28.00
+vertex -2.49 6.01 28.00
+vertex -2.49 6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 6.50 28.00
+vertex -2.49 6.01 105.00
+vertex 0.00 6.50 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 0.00 6.50 105.00
+vertex -2.49 6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -2.49 6.01 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -2.49 6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -2.49 6.01 28.00
+vertex 0.00 6.50 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -2.49 6.01 28.00
+vertex -4.60 4.60 28.00
+vertex -4.60 4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -2.49 6.01 28.00
+vertex -4.60 4.60 105.00
+vertex -2.49 6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -2.49 6.01 105.00
+vertex -4.60 4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -4.60 4.60 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -4.60 4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -4.60 4.60 28.00
+vertex -2.49 6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -4.60 4.60 28.00
+vertex -6.01 2.49 28.00
+vertex -6.01 2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -4.60 4.60 28.00
+vertex -6.01 2.49 105.00
+vertex -4.60 4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -4.60 4.60 105.00
+vertex -6.01 2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -6.01 2.49 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -6.01 2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -6.01 2.49 28.00
+vertex -4.60 4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -6.01 2.49 28.00
+vertex -6.50 0.00 28.00
+vertex -6.50 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -6.01 2.49 28.00
+vertex -6.50 0.00 105.00
+vertex -6.01 2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -6.01 2.49 105.00
+vertex -6.50 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -6.50 0.00 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -6.50 0.00 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -6.50 0.00 28.00
+vertex -6.01 2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -6.50 0.00 28.00
+vertex -6.01 -2.49 28.00
+vertex -6.01 -2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -6.50 0.00 28.00
+vertex -6.01 -2.49 105.00
+vertex -6.50 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -6.50 0.00 105.00
+vertex -6.01 -2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -6.01 -2.49 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -6.01 -2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -6.01 -2.49 28.00
+vertex -6.50 0.00 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -6.01 -2.49 28.00
+vertex -4.60 -4.60 28.00
+vertex -4.60 -4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -6.01 -2.49 28.00
+vertex -4.60 -4.60 105.00
+vertex -6.01 -2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -6.01 -2.49 105.00
+vertex -4.60 -4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -4.60 -4.60 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -4.60 -4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -4.60 -4.60 28.00
+vertex -6.01 -2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -4.60 -4.60 28.00
+vertex -2.49 -6.01 28.00
+vertex -2.49 -6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -4.60 -4.60 28.00
+vertex -2.49 -6.01 105.00
+vertex -4.60 -4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -4.60 -4.60 105.00
+vertex -2.49 -6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -2.49 -6.01 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -2.49 -6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -2.49 -6.01 28.00
+vertex -4.60 -4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -2.49 -6.01 28.00
+vertex -0.00 -6.50 28.00
+vertex -0.00 -6.50 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -2.49 -6.01 28.00
+vertex -0.00 -6.50 105.00
+vertex -2.49 -6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -2.49 -6.01 105.00
+vertex -0.00 -6.50 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -0.00 -6.50 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex -0.00 -6.50 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex -0.00 -6.50 28.00
+vertex -2.49 -6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -0.00 -6.50 28.00
+vertex 2.49 -6.01 28.00
+vertex 2.49 -6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex -0.00 -6.50 28.00
+vertex 2.49 -6.01 105.00
+vertex -0.00 -6.50 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex -0.00 -6.50 105.00
+vertex 2.49 -6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 2.49 -6.01 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 2.49 -6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 2.49 -6.01 28.00
+vertex -0.00 -6.50 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.49 -6.01 28.00
+vertex 4.60 -4.60 28.00
+vertex 4.60 -4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 2.49 -6.01 28.00
+vertex 4.60 -4.60 105.00
+vertex 2.49 -6.01 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 2.49 -6.01 105.00
+vertex 4.60 -4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 4.60 -4.60 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 4.60 -4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 4.60 -4.60 28.00
+vertex 2.49 -6.01 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 4.60 -4.60 28.00
+vertex 6.01 -2.49 28.00
+vertex 6.01 -2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 4.60 -4.60 28.00
+vertex 6.01 -2.49 105.00
+vertex 4.60 -4.60 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 4.60 -4.60 105.00
+vertex 6.01 -2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 6.01 -2.49 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 6.01 -2.49 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 6.01 -2.49 28.00
+vertex 4.60 -4.60 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6.01 -2.49 28.00
+vertex 6.50 -0.00 28.00
+vertex 6.50 -0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 6.01 -2.49 28.00
+vertex 6.50 -0.00 105.00
+vertex 6.01 -2.49 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 6.01 -2.49 105.00
+vertex 6.50 -0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 105.00
+vertex 6.50 -0.00 105.00
+vertex 0.00 0.00 105.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 0.00 0.00 28.00
+vertex 6.50 -0.00 28.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 0.00 0.00 28.00
+vertex 6.50 -0.00 28.00
+vertex 6.01 -2.49 28.00
+endloop
+endfacet
+endsolid s

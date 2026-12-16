@@ -1,0 +1,3922 @@
+solid s
+facet normal 0 0 0
+outer loop
+vertex 768.00 430.00 -2.00
+vertex 765.93 456.28 -2.00
+vertex 765.93 456.28 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 768.00 430.00 -2.00
+vertex 765.93 456.28 98.00
+vertex 768.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 728.00 430.00 98.00
+vertex 768.00 430.00 98.00
+vertex 765.93 456.28 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 728.00 430.00 98.00
+vertex 765.93 456.28 98.00
+vertex 726.42 450.02 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 728.00 430.00 -2.00
+vertex 726.42 450.02 -2.00
+vertex 765.93 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 728.00 430.00 -2.00
+vertex 765.93 456.28 -2.00
+vertex 768.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 450.02 -2.00
+vertex 728.00 430.00 -2.00
+vertex 728.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 450.02 -2.00
+vertex 728.00 430.00 98.00
+vertex 726.42 450.02 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 456.28 -2.00
+vertex 759.78 481.91 -2.00
+vertex 759.78 481.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 456.28 -2.00
+vertex 759.78 481.91 98.00
+vertex 765.93 456.28 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 450.02 98.00
+vertex 765.93 456.28 98.00
+vertex 759.78 481.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 450.02 98.00
+vertex 759.78 481.91 98.00
+vertex 721.74 469.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 450.02 -2.00
+vertex 721.74 469.55 -2.00
+vertex 759.78 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 450.02 -2.00
+vertex 759.78 481.91 -2.00
+vertex 765.93 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 469.55 -2.00
+vertex 726.42 450.02 -2.00
+vertex 726.42 450.02 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 469.55 -2.00
+vertex 726.42 450.02 98.00
+vertex 721.74 469.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 481.91 -2.00
+vertex 749.69 506.27 -2.00
+vertex 749.69 506.27 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 481.91 -2.00
+vertex 749.69 506.27 98.00
+vertex 759.78 481.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 469.55 98.00
+vertex 759.78 481.91 98.00
+vertex 749.69 506.27 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 469.55 98.00
+vertex 749.69 506.27 98.00
+vertex 714.05 488.11 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 469.55 -2.00
+vertex 714.05 488.11 -2.00
+vertex 749.69 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 469.55 -2.00
+vertex 749.69 506.27 -2.00
+vertex 759.78 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 488.11 -2.00
+vertex 721.74 469.55 -2.00
+vertex 721.74 469.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 488.11 -2.00
+vertex 721.74 469.55 98.00
+vertex 714.05 488.11 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 506.27 -2.00
+vertex 735.91 528.75 -2.00
+vertex 735.91 528.75 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 506.27 -2.00
+vertex 735.91 528.75 98.00
+vertex 749.69 506.27 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 488.11 98.00
+vertex 749.69 506.27 98.00
+vertex 735.91 528.75 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 488.11 98.00
+vertex 735.91 528.75 98.00
+vertex 703.55 505.24 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 488.11 -2.00
+vertex 703.55 505.24 -2.00
+vertex 735.91 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 488.11 -2.00
+vertex 735.91 528.75 -2.00
+vertex 749.69 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 505.24 -2.00
+vertex 714.05 488.11 -2.00
+vertex 714.05 488.11 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 505.24 -2.00
+vertex 714.05 488.11 98.00
+vertex 703.55 505.24 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 528.75 -2.00
+vertex 718.79 548.79 -2.00
+vertex 718.79 548.79 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 528.75 -2.00
+vertex 718.79 548.79 98.00
+vertex 735.91 528.75 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 505.24 98.00
+vertex 735.91 528.75 98.00
+vertex 718.79 548.79 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 505.24 98.00
+vertex 718.79 548.79 98.00
+vertex 690.51 520.51 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 505.24 -2.00
+vertex 690.51 520.51 -2.00
+vertex 718.79 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 505.24 -2.00
+vertex 718.79 548.79 -2.00
+vertex 735.91 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 520.51 -2.00
+vertex 703.55 505.24 -2.00
+vertex 703.55 505.24 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 520.51 -2.00
+vertex 703.55 505.24 98.00
+vertex 690.51 520.51 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 548.79 -2.00
+vertex 698.75 565.91 -2.00
+vertex 698.75 565.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 548.79 -2.00
+vertex 698.75 565.91 98.00
+vertex 718.79 548.79 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 520.51 98.00
+vertex 718.79 548.79 98.00
+vertex 698.75 565.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 520.51 98.00
+vertex 698.75 565.91 98.00
+vertex 675.24 533.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 520.51 -2.00
+vertex 675.24 533.55 -2.00
+vertex 698.75 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 520.51 -2.00
+vertex 698.75 565.91 -2.00
+vertex 718.79 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 533.55 -2.00
+vertex 690.51 520.51 -2.00
+vertex 690.51 520.51 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 533.55 -2.00
+vertex 690.51 520.51 98.00
+vertex 675.24 533.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 565.91 -2.00
+vertex 676.27 579.69 -2.00
+vertex 676.27 579.69 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 565.91 -2.00
+vertex 676.27 579.69 98.00
+vertex 698.75 565.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 533.55 98.00
+vertex 698.75 565.91 98.00
+vertex 676.27 579.69 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 533.55 98.00
+vertex 676.27 579.69 98.00
+vertex 658.11 544.05 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 533.55 -2.00
+vertex 658.11 544.05 -2.00
+vertex 676.27 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 533.55 -2.00
+vertex 676.27 579.69 -2.00
+vertex 698.75 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 544.05 -2.00
+vertex 675.24 533.55 -2.00
+vertex 675.24 533.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 544.05 -2.00
+vertex 675.24 533.55 98.00
+vertex 658.11 544.05 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 579.69 -2.00
+vertex 651.91 589.78 -2.00
+vertex 651.91 589.78 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 579.69 -2.00
+vertex 651.91 589.78 98.00
+vertex 676.27 579.69 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 544.05 98.00
+vertex 676.27 579.69 98.00
+vertex 651.91 589.78 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 544.05 98.00
+vertex 651.91 589.78 98.00
+vertex 639.55 551.74 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 544.05 -2.00
+vertex 639.55 551.74 -2.00
+vertex 651.91 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 544.05 -2.00
+vertex 651.91 589.78 -2.00
+vertex 676.27 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 551.74 -2.00
+vertex 658.11 544.05 -2.00
+vertex 658.11 544.05 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 551.74 -2.00
+vertex 658.11 544.05 98.00
+vertex 639.55 551.74 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 589.78 -2.00
+vertex 626.28 595.93 -2.00
+vertex 626.28 595.93 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 589.78 -2.00
+vertex 626.28 595.93 98.00
+vertex 651.91 589.78 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 551.74 98.00
+vertex 651.91 589.78 98.00
+vertex 626.28 595.93 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 551.74 98.00
+vertex 626.28 595.93 98.00
+vertex 620.02 556.42 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 551.74 -2.00
+vertex 620.02 556.42 -2.00
+vertex 626.28 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 551.74 -2.00
+vertex 626.28 595.93 -2.00
+vertex 651.91 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 556.42 -2.00
+vertex 639.55 551.74 -2.00
+vertex 639.55 551.74 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 556.42 -2.00
+vertex 639.55 551.74 98.00
+vertex 620.02 556.42 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 595.93 -2.00
+vertex 600.00 598.00 -2.00
+vertex 600.00 598.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 595.93 -2.00
+vertex 600.00 598.00 98.00
+vertex 626.28 595.93 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 556.42 98.00
+vertex 626.28 595.93 98.00
+vertex 600.00 598.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 556.42 98.00
+vertex 600.00 598.00 98.00
+vertex 600.00 558.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 556.42 -2.00
+vertex 600.00 558.00 -2.00
+vertex 600.00 598.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 556.42 -2.00
+vertex 600.00 598.00 -2.00
+vertex 626.28 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 558.00 -2.00
+vertex 620.02 556.42 -2.00
+vertex 620.02 556.42 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 558.00 -2.00
+vertex 620.02 556.42 98.00
+vertex 600.00 558.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 598.00 -2.00
+vertex 573.72 595.93 -2.00
+vertex 573.72 595.93 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 598.00 -2.00
+vertex 573.72 595.93 98.00
+vertex 600.00 598.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 558.00 98.00
+vertex 600.00 598.00 98.00
+vertex 573.72 595.93 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 558.00 98.00
+vertex 573.72 595.93 98.00
+vertex 579.98 556.42 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 558.00 -2.00
+vertex 579.98 556.42 -2.00
+vertex 573.72 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 558.00 -2.00
+vertex 573.72 595.93 -2.00
+vertex 600.00 598.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 556.42 -2.00
+vertex 600.00 558.00 -2.00
+vertex 600.00 558.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 556.42 -2.00
+vertex 600.00 558.00 98.00
+vertex 579.98 556.42 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 595.93 -2.00
+vertex 548.09 589.78 -2.00
+vertex 548.09 589.78 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 595.93 -2.00
+vertex 548.09 589.78 98.00
+vertex 573.72 595.93 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 556.42 98.00
+vertex 573.72 595.93 98.00
+vertex 548.09 589.78 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 556.42 98.00
+vertex 548.09 589.78 98.00
+vertex 560.45 551.74 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 556.42 -2.00
+vertex 560.45 551.74 -2.00
+vertex 548.09 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 556.42 -2.00
+vertex 548.09 589.78 -2.00
+vertex 573.72 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 551.74 -2.00
+vertex 579.98 556.42 -2.00
+vertex 579.98 556.42 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 551.74 -2.00
+vertex 579.98 556.42 98.00
+vertex 560.45 551.74 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 589.78 -2.00
+vertex 523.73 579.69 -2.00
+vertex 523.73 579.69 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 589.78 -2.00
+vertex 523.73 579.69 98.00
+vertex 548.09 589.78 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 551.74 98.00
+vertex 548.09 589.78 98.00
+vertex 523.73 579.69 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 551.74 98.00
+vertex 523.73 579.69 98.00
+vertex 541.89 544.05 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 551.74 -2.00
+vertex 541.89 544.05 -2.00
+vertex 523.73 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 551.74 -2.00
+vertex 523.73 579.69 -2.00
+vertex 548.09 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 544.05 -2.00
+vertex 560.45 551.74 -2.00
+vertex 560.45 551.74 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 544.05 -2.00
+vertex 560.45 551.74 98.00
+vertex 541.89 544.05 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 579.69 -2.00
+vertex 501.25 565.91 -2.00
+vertex 501.25 565.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 579.69 -2.00
+vertex 501.25 565.91 98.00
+vertex 523.73 579.69 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 544.05 98.00
+vertex 523.73 579.69 98.00
+vertex 501.25 565.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 544.05 98.00
+vertex 501.25 565.91 98.00
+vertex 524.76 533.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 544.05 -2.00
+vertex 524.76 533.55 -2.00
+vertex 501.25 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 544.05 -2.00
+vertex 501.25 565.91 -2.00
+vertex 523.73 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 533.55 -2.00
+vertex 541.89 544.05 -2.00
+vertex 541.89 544.05 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 533.55 -2.00
+vertex 541.89 544.05 98.00
+vertex 524.76 533.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 565.91 -2.00
+vertex 481.21 548.79 -2.00
+vertex 481.21 548.79 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 565.91 -2.00
+vertex 481.21 548.79 98.00
+vertex 501.25 565.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 533.55 98.00
+vertex 501.25 565.91 98.00
+vertex 481.21 548.79 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 533.55 98.00
+vertex 481.21 548.79 98.00
+vertex 509.49 520.51 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 533.55 -2.00
+vertex 509.49 520.51 -2.00
+vertex 481.21 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 533.55 -2.00
+vertex 481.21 548.79 -2.00
+vertex 501.25 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 520.51 -2.00
+vertex 524.76 533.55 -2.00
+vertex 524.76 533.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 520.51 -2.00
+vertex 524.76 533.55 98.00
+vertex 509.49 520.51 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 548.79 -2.00
+vertex 464.09 528.75 -2.00
+vertex 464.09 528.75 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 548.79 -2.00
+vertex 464.09 528.75 98.00
+vertex 481.21 548.79 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 520.51 98.00
+vertex 481.21 548.79 98.00
+vertex 464.09 528.75 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 520.51 98.00
+vertex 464.09 528.75 98.00
+vertex 496.45 505.24 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 520.51 -2.00
+vertex 496.45 505.24 -2.00
+vertex 464.09 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 520.51 -2.00
+vertex 464.09 528.75 -2.00
+vertex 481.21 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 505.24 -2.00
+vertex 509.49 520.51 -2.00
+vertex 509.49 520.51 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 505.24 -2.00
+vertex 509.49 520.51 98.00
+vertex 496.45 505.24 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 528.75 -2.00
+vertex 450.31 506.27 -2.00
+vertex 450.31 506.27 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 528.75 -2.00
+vertex 450.31 506.27 98.00
+vertex 464.09 528.75 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 505.24 98.00
+vertex 464.09 528.75 98.00
+vertex 450.31 506.27 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 505.24 98.00
+vertex 450.31 506.27 98.00
+vertex 485.95 488.11 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 505.24 -2.00
+vertex 485.95 488.11 -2.00
+vertex 450.31 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 505.24 -2.00
+vertex 450.31 506.27 -2.00
+vertex 464.09 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 488.11 -2.00
+vertex 496.45 505.24 -2.00
+vertex 496.45 505.24 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 488.11 -2.00
+vertex 496.45 505.24 98.00
+vertex 485.95 488.11 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 506.27 -2.00
+vertex 440.22 481.91 -2.00
+vertex 440.22 481.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 506.27 -2.00
+vertex 440.22 481.91 98.00
+vertex 450.31 506.27 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 488.11 98.00
+vertex 450.31 506.27 98.00
+vertex 440.22 481.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 488.11 98.00
+vertex 440.22 481.91 98.00
+vertex 478.26 469.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 488.11 -2.00
+vertex 478.26 469.55 -2.00
+vertex 440.22 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 488.11 -2.00
+vertex 440.22 481.91 -2.00
+vertex 450.31 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 469.55 -2.00
+vertex 485.95 488.11 -2.00
+vertex 485.95 488.11 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 469.55 -2.00
+vertex 485.95 488.11 98.00
+vertex 478.26 469.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 481.91 -2.00
+vertex 434.07 456.28 -2.00
+vertex 434.07 456.28 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 481.91 -2.00
+vertex 434.07 456.28 98.00
+vertex 440.22 481.91 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 469.55 98.00
+vertex 440.22 481.91 98.00
+vertex 434.07 456.28 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 469.55 98.00
+vertex 434.07 456.28 98.00
+vertex 473.58 450.02 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 469.55 -2.00
+vertex 473.58 450.02 -2.00
+vertex 434.07 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 469.55 -2.00
+vertex 434.07 456.28 -2.00
+vertex 440.22 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 450.02 -2.00
+vertex 478.26 469.55 -2.00
+vertex 478.26 469.55 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 450.02 -2.00
+vertex 478.26 469.55 98.00
+vertex 473.58 450.02 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 456.28 -2.00
+vertex 432.00 430.00 -2.00
+vertex 432.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 456.28 -2.00
+vertex 432.00 430.00 98.00
+vertex 434.07 456.28 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 450.02 98.00
+vertex 434.07 456.28 98.00
+vertex 432.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 450.02 98.00
+vertex 432.00 430.00 98.00
+vertex 472.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 450.02 -2.00
+vertex 472.00 430.00 -2.00
+vertex 432.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 450.02 -2.00
+vertex 432.00 430.00 -2.00
+vertex 434.07 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 472.00 430.00 -2.00
+vertex 473.58 450.02 -2.00
+vertex 473.58 450.02 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 472.00 430.00 -2.00
+vertex 473.58 450.02 98.00
+vertex 472.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 432.00 430.00 -2.00
+vertex 434.07 403.72 -2.00
+vertex 434.07 403.72 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 432.00 430.00 -2.00
+vertex 434.07 403.72 98.00
+vertex 432.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 472.00 430.00 98.00
+vertex 432.00 430.00 98.00
+vertex 434.07 403.72 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 472.00 430.00 98.00
+vertex 434.07 403.72 98.00
+vertex 473.58 409.98 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 472.00 430.00 -2.00
+vertex 473.58 409.98 -2.00
+vertex 434.07 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 472.00 430.00 -2.00
+vertex 434.07 403.72 -2.00
+vertex 432.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 409.98 -2.00
+vertex 472.00 430.00 -2.00
+vertex 472.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 409.98 -2.00
+vertex 472.00 430.00 98.00
+vertex 473.58 409.98 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 403.72 -2.00
+vertex 440.22 378.09 -2.00
+vertex 440.22 378.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 403.72 -2.00
+vertex 440.22 378.09 98.00
+vertex 434.07 403.72 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 409.98 98.00
+vertex 434.07 403.72 98.00
+vertex 440.22 378.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 409.98 98.00
+vertex 440.22 378.09 98.00
+vertex 478.26 390.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 409.98 -2.00
+vertex 478.26 390.45 -2.00
+vertex 440.22 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 473.58 409.98 -2.00
+vertex 440.22 378.09 -2.00
+vertex 434.07 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 390.45 -2.00
+vertex 473.58 409.98 -2.00
+vertex 473.58 409.98 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 390.45 -2.00
+vertex 473.58 409.98 98.00
+vertex 478.26 390.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 378.09 -2.00
+vertex 450.31 353.73 -2.00
+vertex 450.31 353.73 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 378.09 -2.00
+vertex 450.31 353.73 98.00
+vertex 440.22 378.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 390.45 98.00
+vertex 440.22 378.09 98.00
+vertex 450.31 353.73 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 390.45 98.00
+vertex 450.31 353.73 98.00
+vertex 485.95 371.89 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 390.45 -2.00
+vertex 485.95 371.89 -2.00
+vertex 450.31 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 478.26 390.45 -2.00
+vertex 450.31 353.73 -2.00
+vertex 440.22 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 371.89 -2.00
+vertex 478.26 390.45 -2.00
+vertex 478.26 390.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 371.89 -2.00
+vertex 478.26 390.45 98.00
+vertex 485.95 371.89 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 353.73 -2.00
+vertex 464.09 331.25 -2.00
+vertex 464.09 331.25 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 353.73 -2.00
+vertex 464.09 331.25 98.00
+vertex 450.31 353.73 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 371.89 98.00
+vertex 450.31 353.73 98.00
+vertex 464.09 331.25 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 371.89 98.00
+vertex 464.09 331.25 98.00
+vertex 496.45 354.76 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 371.89 -2.00
+vertex 496.45 354.76 -2.00
+vertex 464.09 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 485.95 371.89 -2.00
+vertex 464.09 331.25 -2.00
+vertex 450.31 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 354.76 -2.00
+vertex 485.95 371.89 -2.00
+vertex 485.95 371.89 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 354.76 -2.00
+vertex 485.95 371.89 98.00
+vertex 496.45 354.76 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 331.25 -2.00
+vertex 481.21 311.21 -2.00
+vertex 481.21 311.21 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 331.25 -2.00
+vertex 481.21 311.21 98.00
+vertex 464.09 331.25 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 354.76 98.00
+vertex 464.09 331.25 98.00
+vertex 481.21 311.21 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 354.76 98.00
+vertex 481.21 311.21 98.00
+vertex 509.49 339.49 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 354.76 -2.00
+vertex 509.49 339.49 -2.00
+vertex 481.21 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 496.45 354.76 -2.00
+vertex 481.21 311.21 -2.00
+vertex 464.09 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 339.49 -2.00
+vertex 496.45 354.76 -2.00
+vertex 496.45 354.76 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 339.49 -2.00
+vertex 496.45 354.76 98.00
+vertex 509.49 339.49 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 311.21 -2.00
+vertex 501.25 294.09 -2.00
+vertex 501.25 294.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 311.21 -2.00
+vertex 501.25 294.09 98.00
+vertex 481.21 311.21 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 339.49 98.00
+vertex 481.21 311.21 98.00
+vertex 501.25 294.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 339.49 98.00
+vertex 501.25 294.09 98.00
+vertex 524.76 326.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 339.49 -2.00
+vertex 524.76 326.45 -2.00
+vertex 501.25 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 509.49 339.49 -2.00
+vertex 501.25 294.09 -2.00
+vertex 481.21 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 326.45 -2.00
+vertex 509.49 339.49 -2.00
+vertex 509.49 339.49 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 326.45 -2.00
+vertex 509.49 339.49 98.00
+vertex 524.76 326.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 294.09 -2.00
+vertex 523.73 280.31 -2.00
+vertex 523.73 280.31 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 294.09 -2.00
+vertex 523.73 280.31 98.00
+vertex 501.25 294.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 326.45 98.00
+vertex 501.25 294.09 98.00
+vertex 523.73 280.31 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 326.45 98.00
+vertex 523.73 280.31 98.00
+vertex 541.89 315.95 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 326.45 -2.00
+vertex 541.89 315.95 -2.00
+vertex 523.73 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 524.76 326.45 -2.00
+vertex 523.73 280.31 -2.00
+vertex 501.25 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 315.95 -2.00
+vertex 524.76 326.45 -2.00
+vertex 524.76 326.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 315.95 -2.00
+vertex 524.76 326.45 98.00
+vertex 541.89 315.95 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 280.31 -2.00
+vertex 548.09 270.22 -2.00
+vertex 548.09 270.22 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 280.31 -2.00
+vertex 548.09 270.22 98.00
+vertex 523.73 280.31 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 315.95 98.00
+vertex 523.73 280.31 98.00
+vertex 548.09 270.22 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 315.95 98.00
+vertex 548.09 270.22 98.00
+vertex 560.45 308.26 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 315.95 -2.00
+vertex 560.45 308.26 -2.00
+vertex 548.09 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 541.89 315.95 -2.00
+vertex 548.09 270.22 -2.00
+vertex 523.73 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 308.26 -2.00
+vertex 541.89 315.95 -2.00
+vertex 541.89 315.95 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 308.26 -2.00
+vertex 541.89 315.95 98.00
+vertex 560.45 308.26 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 270.22 -2.00
+vertex 573.72 264.07 -2.00
+vertex 573.72 264.07 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 270.22 -2.00
+vertex 573.72 264.07 98.00
+vertex 548.09 270.22 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 308.26 98.00
+vertex 548.09 270.22 98.00
+vertex 573.72 264.07 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 308.26 98.00
+vertex 573.72 264.07 98.00
+vertex 579.98 303.58 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 308.26 -2.00
+vertex 579.98 303.58 -2.00
+vertex 573.72 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 560.45 308.26 -2.00
+vertex 573.72 264.07 -2.00
+vertex 548.09 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 303.58 -2.00
+vertex 560.45 308.26 -2.00
+vertex 560.45 308.26 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 303.58 -2.00
+vertex 560.45 308.26 98.00
+vertex 579.98 303.58 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 264.07 -2.00
+vertex 600.00 262.00 -2.00
+vertex 600.00 262.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 264.07 -2.00
+vertex 600.00 262.00 98.00
+vertex 573.72 264.07 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 303.58 98.00
+vertex 573.72 264.07 98.00
+vertex 600.00 262.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 303.58 98.00
+vertex 600.00 262.00 98.00
+vertex 600.00 302.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 303.58 -2.00
+vertex 600.00 302.00 -2.00
+vertex 600.00 262.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 579.98 303.58 -2.00
+vertex 600.00 262.00 -2.00
+vertex 573.72 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 302.00 -2.00
+vertex 579.98 303.58 -2.00
+vertex 579.98 303.58 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 302.00 -2.00
+vertex 579.98 303.58 98.00
+vertex 600.00 302.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 262.00 -2.00
+vertex 626.28 264.07 -2.00
+vertex 626.28 264.07 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 262.00 -2.00
+vertex 626.28 264.07 98.00
+vertex 600.00 262.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 302.00 98.00
+vertex 600.00 262.00 98.00
+vertex 626.28 264.07 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 302.00 98.00
+vertex 626.28 264.07 98.00
+vertex 620.02 303.58 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 302.00 -2.00
+vertex 620.02 303.58 -2.00
+vertex 626.28 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 302.00 -2.00
+vertex 626.28 264.07 -2.00
+vertex 600.00 262.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 303.58 -2.00
+vertex 600.00 302.00 -2.00
+vertex 600.00 302.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 303.58 -2.00
+vertex 600.00 302.00 98.00
+vertex 620.02 303.58 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 264.07 -2.00
+vertex 651.91 270.22 -2.00
+vertex 651.91 270.22 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 264.07 -2.00
+vertex 651.91 270.22 98.00
+vertex 626.28 264.07 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 303.58 98.00
+vertex 626.28 264.07 98.00
+vertex 651.91 270.22 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 303.58 98.00
+vertex 651.91 270.22 98.00
+vertex 639.55 308.26 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 303.58 -2.00
+vertex 639.55 308.26 -2.00
+vertex 651.91 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 620.02 303.58 -2.00
+vertex 651.91 270.22 -2.00
+vertex 626.28 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 308.26 -2.00
+vertex 620.02 303.58 -2.00
+vertex 620.02 303.58 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 308.26 -2.00
+vertex 620.02 303.58 98.00
+vertex 639.55 308.26 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 270.22 -2.00
+vertex 676.27 280.31 -2.00
+vertex 676.27 280.31 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 270.22 -2.00
+vertex 676.27 280.31 98.00
+vertex 651.91 270.22 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 308.26 98.00
+vertex 651.91 270.22 98.00
+vertex 676.27 280.31 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 308.26 98.00
+vertex 676.27 280.31 98.00
+vertex 658.11 315.95 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 308.26 -2.00
+vertex 658.11 315.95 -2.00
+vertex 676.27 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 639.55 308.26 -2.00
+vertex 676.27 280.31 -2.00
+vertex 651.91 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 315.95 -2.00
+vertex 639.55 308.26 -2.00
+vertex 639.55 308.26 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 315.95 -2.00
+vertex 639.55 308.26 98.00
+vertex 658.11 315.95 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 280.31 -2.00
+vertex 698.75 294.09 -2.00
+vertex 698.75 294.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 280.31 -2.00
+vertex 698.75 294.09 98.00
+vertex 676.27 280.31 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 315.95 98.00
+vertex 676.27 280.31 98.00
+vertex 698.75 294.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 315.95 98.00
+vertex 698.75 294.09 98.00
+vertex 675.24 326.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 315.95 -2.00
+vertex 675.24 326.45 -2.00
+vertex 698.75 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 658.11 315.95 -2.00
+vertex 698.75 294.09 -2.00
+vertex 676.27 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 326.45 -2.00
+vertex 658.11 315.95 -2.00
+vertex 658.11 315.95 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 326.45 -2.00
+vertex 658.11 315.95 98.00
+vertex 675.24 326.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 294.09 -2.00
+vertex 718.79 311.21 -2.00
+vertex 718.79 311.21 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 294.09 -2.00
+vertex 718.79 311.21 98.00
+vertex 698.75 294.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 326.45 98.00
+vertex 698.75 294.09 98.00
+vertex 718.79 311.21 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 326.45 98.00
+vertex 718.79 311.21 98.00
+vertex 690.51 339.49 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 326.45 -2.00
+vertex 690.51 339.49 -2.00
+vertex 718.79 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 675.24 326.45 -2.00
+vertex 718.79 311.21 -2.00
+vertex 698.75 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 339.49 -2.00
+vertex 675.24 326.45 -2.00
+vertex 675.24 326.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 339.49 -2.00
+vertex 675.24 326.45 98.00
+vertex 690.51 339.49 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 311.21 -2.00
+vertex 735.91 331.25 -2.00
+vertex 735.91 331.25 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 311.21 -2.00
+vertex 735.91 331.25 98.00
+vertex 718.79 311.21 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 339.49 98.00
+vertex 718.79 311.21 98.00
+vertex 735.91 331.25 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 339.49 98.00
+vertex 735.91 331.25 98.00
+vertex 703.55 354.76 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 339.49 -2.00
+vertex 703.55 354.76 -2.00
+vertex 735.91 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 690.51 339.49 -2.00
+vertex 735.91 331.25 -2.00
+vertex 718.79 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 354.76 -2.00
+vertex 690.51 339.49 -2.00
+vertex 690.51 339.49 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 354.76 -2.00
+vertex 690.51 339.49 98.00
+vertex 703.55 354.76 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 331.25 -2.00
+vertex 749.69 353.73 -2.00
+vertex 749.69 353.73 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 331.25 -2.00
+vertex 749.69 353.73 98.00
+vertex 735.91 331.25 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 354.76 98.00
+vertex 735.91 331.25 98.00
+vertex 749.69 353.73 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 354.76 98.00
+vertex 749.69 353.73 98.00
+vertex 714.05 371.89 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 354.76 -2.00
+vertex 714.05 371.89 -2.00
+vertex 749.69 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 703.55 354.76 -2.00
+vertex 749.69 353.73 -2.00
+vertex 735.91 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 371.89 -2.00
+vertex 703.55 354.76 -2.00
+vertex 703.55 354.76 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 371.89 -2.00
+vertex 703.55 354.76 98.00
+vertex 714.05 371.89 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 353.73 -2.00
+vertex 759.78 378.09 -2.00
+vertex 759.78 378.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 353.73 -2.00
+vertex 759.78 378.09 98.00
+vertex 749.69 353.73 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 371.89 98.00
+vertex 749.69 353.73 98.00
+vertex 759.78 378.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 371.89 98.00
+vertex 759.78 378.09 98.00
+vertex 721.74 390.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 371.89 -2.00
+vertex 721.74 390.45 -2.00
+vertex 759.78 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 714.05 371.89 -2.00
+vertex 759.78 378.09 -2.00
+vertex 749.69 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 390.45 -2.00
+vertex 714.05 371.89 -2.00
+vertex 714.05 371.89 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 390.45 -2.00
+vertex 714.05 371.89 98.00
+vertex 721.74 390.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 378.09 -2.00
+vertex 765.93 403.72 -2.00
+vertex 765.93 403.72 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 378.09 -2.00
+vertex 765.93 403.72 98.00
+vertex 759.78 378.09 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 390.45 98.00
+vertex 759.78 378.09 98.00
+vertex 765.93 403.72 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 390.45 98.00
+vertex 765.93 403.72 98.00
+vertex 726.42 409.98 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 390.45 -2.00
+vertex 726.42 409.98 -2.00
+vertex 765.93 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 721.74 390.45 -2.00
+vertex 765.93 403.72 -2.00
+vertex 759.78 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 409.98 -2.00
+vertex 721.74 390.45 -2.00
+vertex 721.74 390.45 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 409.98 -2.00
+vertex 721.74 390.45 98.00
+vertex 726.42 409.98 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 403.72 -2.00
+vertex 768.00 430.00 -2.00
+vertex 768.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 403.72 -2.00
+vertex 768.00 430.00 98.00
+vertex 765.93 403.72 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 409.98 98.00
+vertex 765.93 403.72 98.00
+vertex 768.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 409.98 98.00
+vertex 768.00 430.00 98.00
+vertex 728.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 409.98 -2.00
+vertex 728.00 430.00 -2.00
+vertex 768.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 726.42 409.98 -2.00
+vertex 768.00 430.00 -2.00
+vertex 765.93 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 728.00 430.00 -2.00
+vertex 726.42 409.98 -2.00
+vertex 726.42 409.98 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 728.00 430.00 -2.00
+vertex 726.42 409.98 98.00
+vertex 728.00 430.00 98.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 768.00 430.00 -2.00
+vertex 765.93 456.28 -2.00
+vertex 765.93 456.28 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 768.00 430.00 -2.00
+vertex 765.93 456.28 20.00
+vertex 768.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 768.00 430.00 20.00
+vertex 765.93 456.28 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 765.93 456.28 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 765.93 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 765.93 456.28 -2.00
+vertex 768.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 456.28 -2.00
+vertex 759.78 481.91 -2.00
+vertex 759.78 481.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 456.28 -2.00
+vertex 759.78 481.91 20.00
+vertex 765.93 456.28 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 765.93 456.28 20.00
+vertex 759.78 481.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 759.78 481.91 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 759.78 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 759.78 481.91 -2.00
+vertex 765.93 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 481.91 -2.00
+vertex 749.69 506.27 -2.00
+vertex 749.69 506.27 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 481.91 -2.00
+vertex 749.69 506.27 20.00
+vertex 759.78 481.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 759.78 481.91 20.00
+vertex 749.69 506.27 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 749.69 506.27 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 749.69 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 749.69 506.27 -2.00
+vertex 759.78 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 506.27 -2.00
+vertex 735.91 528.75 -2.00
+vertex 735.91 528.75 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 506.27 -2.00
+vertex 735.91 528.75 20.00
+vertex 749.69 506.27 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 749.69 506.27 20.00
+vertex 735.91 528.75 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 735.91 528.75 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 735.91 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 735.91 528.75 -2.00
+vertex 749.69 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 528.75 -2.00
+vertex 718.79 548.79 -2.00
+vertex 718.79 548.79 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 528.75 -2.00
+vertex 718.79 548.79 20.00
+vertex 735.91 528.75 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 735.91 528.75 20.00
+vertex 718.79 548.79 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 718.79 548.79 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 718.79 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 718.79 548.79 -2.00
+vertex 735.91 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 548.79 -2.00
+vertex 698.75 565.91 -2.00
+vertex 698.75 565.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 548.79 -2.00
+vertex 698.75 565.91 20.00
+vertex 718.79 548.79 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 718.79 548.79 20.00
+vertex 698.75 565.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 698.75 565.91 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 698.75 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 698.75 565.91 -2.00
+vertex 718.79 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 565.91 -2.00
+vertex 676.27 579.69 -2.00
+vertex 676.27 579.69 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 565.91 -2.00
+vertex 676.27 579.69 20.00
+vertex 698.75 565.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 698.75 565.91 20.00
+vertex 676.27 579.69 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 676.27 579.69 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 676.27 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 676.27 579.69 -2.00
+vertex 698.75 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 579.69 -2.00
+vertex 651.91 589.78 -2.00
+vertex 651.91 589.78 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 579.69 -2.00
+vertex 651.91 589.78 20.00
+vertex 676.27 579.69 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 676.27 579.69 20.00
+vertex 651.91 589.78 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 651.91 589.78 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 651.91 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 651.91 589.78 -2.00
+vertex 676.27 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 589.78 -2.00
+vertex 626.28 595.93 -2.00
+vertex 626.28 595.93 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 589.78 -2.00
+vertex 626.28 595.93 20.00
+vertex 651.91 589.78 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 651.91 589.78 20.00
+vertex 626.28 595.93 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 626.28 595.93 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 626.28 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 626.28 595.93 -2.00
+vertex 651.91 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 595.93 -2.00
+vertex 600.00 598.00 -2.00
+vertex 600.00 598.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 595.93 -2.00
+vertex 600.00 598.00 20.00
+vertex 626.28 595.93 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 626.28 595.93 20.00
+vertex 600.00 598.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 600.00 598.00 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 600.00 598.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 598.00 -2.00
+vertex 626.28 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 598.00 -2.00
+vertex 573.72 595.93 -2.00
+vertex 573.72 595.93 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 598.00 -2.00
+vertex 573.72 595.93 20.00
+vertex 600.00 598.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 600.00 598.00 20.00
+vertex 573.72 595.93 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 573.72 595.93 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 573.72 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 573.72 595.93 -2.00
+vertex 600.00 598.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 595.93 -2.00
+vertex 548.09 589.78 -2.00
+vertex 548.09 589.78 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 595.93 -2.00
+vertex 548.09 589.78 20.00
+vertex 573.72 595.93 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 573.72 595.93 20.00
+vertex 548.09 589.78 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 548.09 589.78 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 548.09 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 548.09 589.78 -2.00
+vertex 573.72 595.93 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 589.78 -2.00
+vertex 523.73 579.69 -2.00
+vertex 523.73 579.69 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 589.78 -2.00
+vertex 523.73 579.69 20.00
+vertex 548.09 589.78 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 548.09 589.78 20.00
+vertex 523.73 579.69 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 523.73 579.69 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 523.73 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 523.73 579.69 -2.00
+vertex 548.09 589.78 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 579.69 -2.00
+vertex 501.25 565.91 -2.00
+vertex 501.25 565.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 579.69 -2.00
+vertex 501.25 565.91 20.00
+vertex 523.73 579.69 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 523.73 579.69 20.00
+vertex 501.25 565.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 501.25 565.91 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 501.25 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 501.25 565.91 -2.00
+vertex 523.73 579.69 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 565.91 -2.00
+vertex 481.21 548.79 -2.00
+vertex 481.21 548.79 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 565.91 -2.00
+vertex 481.21 548.79 20.00
+vertex 501.25 565.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 501.25 565.91 20.00
+vertex 481.21 548.79 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 481.21 548.79 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 481.21 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 481.21 548.79 -2.00
+vertex 501.25 565.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 548.79 -2.00
+vertex 464.09 528.75 -2.00
+vertex 464.09 528.75 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 548.79 -2.00
+vertex 464.09 528.75 20.00
+vertex 481.21 548.79 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 481.21 548.79 20.00
+vertex 464.09 528.75 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 464.09 528.75 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 464.09 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 464.09 528.75 -2.00
+vertex 481.21 548.79 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 528.75 -2.00
+vertex 450.31 506.27 -2.00
+vertex 450.31 506.27 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 528.75 -2.00
+vertex 450.31 506.27 20.00
+vertex 464.09 528.75 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 464.09 528.75 20.00
+vertex 450.31 506.27 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 450.31 506.27 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 450.31 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 450.31 506.27 -2.00
+vertex 464.09 528.75 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 506.27 -2.00
+vertex 440.22 481.91 -2.00
+vertex 440.22 481.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 506.27 -2.00
+vertex 440.22 481.91 20.00
+vertex 450.31 506.27 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 450.31 506.27 20.00
+vertex 440.22 481.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 440.22 481.91 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 440.22 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 440.22 481.91 -2.00
+vertex 450.31 506.27 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 481.91 -2.00
+vertex 434.07 456.28 -2.00
+vertex 434.07 456.28 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 481.91 -2.00
+vertex 434.07 456.28 20.00
+vertex 440.22 481.91 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 440.22 481.91 20.00
+vertex 434.07 456.28 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 434.07 456.28 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 434.07 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 434.07 456.28 -2.00
+vertex 440.22 481.91 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 456.28 -2.00
+vertex 432.00 430.00 -2.00
+vertex 432.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 456.28 -2.00
+vertex 432.00 430.00 20.00
+vertex 434.07 456.28 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 434.07 456.28 20.00
+vertex 432.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 432.00 430.00 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 432.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 432.00 430.00 -2.00
+vertex 434.07 456.28 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 432.00 430.00 -2.00
+vertex 434.07 403.72 -2.00
+vertex 434.07 403.72 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 432.00 430.00 -2.00
+vertex 434.07 403.72 20.00
+vertex 432.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 432.00 430.00 20.00
+vertex 434.07 403.72 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 434.07 403.72 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 434.07 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 434.07 403.72 -2.00
+vertex 432.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 403.72 -2.00
+vertex 440.22 378.09 -2.00
+vertex 440.22 378.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 434.07 403.72 -2.00
+vertex 440.22 378.09 20.00
+vertex 434.07 403.72 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 434.07 403.72 20.00
+vertex 440.22 378.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 440.22 378.09 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 440.22 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 440.22 378.09 -2.00
+vertex 434.07 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 378.09 -2.00
+vertex 450.31 353.73 -2.00
+vertex 450.31 353.73 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 440.22 378.09 -2.00
+vertex 450.31 353.73 20.00
+vertex 440.22 378.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 440.22 378.09 20.00
+vertex 450.31 353.73 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 450.31 353.73 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 450.31 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 450.31 353.73 -2.00
+vertex 440.22 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 353.73 -2.00
+vertex 464.09 331.25 -2.00
+vertex 464.09 331.25 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 450.31 353.73 -2.00
+vertex 464.09 331.25 20.00
+vertex 450.31 353.73 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 450.31 353.73 20.00
+vertex 464.09 331.25 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 464.09 331.25 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 464.09 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 464.09 331.25 -2.00
+vertex 450.31 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 331.25 -2.00
+vertex 481.21 311.21 -2.00
+vertex 481.21 311.21 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 464.09 331.25 -2.00
+vertex 481.21 311.21 20.00
+vertex 464.09 331.25 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 464.09 331.25 20.00
+vertex 481.21 311.21 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 481.21 311.21 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 481.21 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 481.21 311.21 -2.00
+vertex 464.09 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 311.21 -2.00
+vertex 501.25 294.09 -2.00
+vertex 501.25 294.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 481.21 311.21 -2.00
+vertex 501.25 294.09 20.00
+vertex 481.21 311.21 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 481.21 311.21 20.00
+vertex 501.25 294.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 501.25 294.09 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 501.25 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 501.25 294.09 -2.00
+vertex 481.21 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 294.09 -2.00
+vertex 523.73 280.31 -2.00
+vertex 523.73 280.31 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 501.25 294.09 -2.00
+vertex 523.73 280.31 20.00
+vertex 501.25 294.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 501.25 294.09 20.00
+vertex 523.73 280.31 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 523.73 280.31 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 523.73 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 523.73 280.31 -2.00
+vertex 501.25 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 280.31 -2.00
+vertex 548.09 270.22 -2.00
+vertex 548.09 270.22 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 523.73 280.31 -2.00
+vertex 548.09 270.22 20.00
+vertex 523.73 280.31 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 523.73 280.31 20.00
+vertex 548.09 270.22 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 548.09 270.22 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 548.09 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 548.09 270.22 -2.00
+vertex 523.73 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 270.22 -2.00
+vertex 573.72 264.07 -2.00
+vertex 573.72 264.07 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 548.09 270.22 -2.00
+vertex 573.72 264.07 20.00
+vertex 548.09 270.22 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 548.09 270.22 20.00
+vertex 573.72 264.07 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 573.72 264.07 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 573.72 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 573.72 264.07 -2.00
+vertex 548.09 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 264.07 -2.00
+vertex 600.00 262.00 -2.00
+vertex 600.00 262.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 573.72 264.07 -2.00
+vertex 600.00 262.00 20.00
+vertex 573.72 264.07 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 573.72 264.07 20.00
+vertex 600.00 262.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 600.00 262.00 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 600.00 262.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 262.00 -2.00
+vertex 573.72 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 262.00 -2.00
+vertex 626.28 264.07 -2.00
+vertex 626.28 264.07 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 262.00 -2.00
+vertex 626.28 264.07 20.00
+vertex 600.00 262.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 600.00 262.00 20.00
+vertex 626.28 264.07 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 626.28 264.07 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 626.28 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 626.28 264.07 -2.00
+vertex 600.00 262.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 264.07 -2.00
+vertex 651.91 270.22 -2.00
+vertex 651.91 270.22 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 626.28 264.07 -2.00
+vertex 651.91 270.22 20.00
+vertex 626.28 264.07 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 626.28 264.07 20.00
+vertex 651.91 270.22 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 651.91 270.22 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 651.91 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 651.91 270.22 -2.00
+vertex 626.28 264.07 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 270.22 -2.00
+vertex 676.27 280.31 -2.00
+vertex 676.27 280.31 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 651.91 270.22 -2.00
+vertex 676.27 280.31 20.00
+vertex 651.91 270.22 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 651.91 270.22 20.00
+vertex 676.27 280.31 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 676.27 280.31 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 676.27 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 676.27 280.31 -2.00
+vertex 651.91 270.22 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 280.31 -2.00
+vertex 698.75 294.09 -2.00
+vertex 698.75 294.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 676.27 280.31 -2.00
+vertex 698.75 294.09 20.00
+vertex 676.27 280.31 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 676.27 280.31 20.00
+vertex 698.75 294.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 698.75 294.09 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 698.75 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 698.75 294.09 -2.00
+vertex 676.27 280.31 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 294.09 -2.00
+vertex 718.79 311.21 -2.00
+vertex 718.79 311.21 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 698.75 294.09 -2.00
+vertex 718.79 311.21 20.00
+vertex 698.75 294.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 698.75 294.09 20.00
+vertex 718.79 311.21 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 718.79 311.21 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 718.79 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 718.79 311.21 -2.00
+vertex 698.75 294.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 311.21 -2.00
+vertex 735.91 331.25 -2.00
+vertex 735.91 331.25 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 718.79 311.21 -2.00
+vertex 735.91 331.25 20.00
+vertex 718.79 311.21 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 718.79 311.21 20.00
+vertex 735.91 331.25 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 735.91 331.25 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 735.91 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 735.91 331.25 -2.00
+vertex 718.79 311.21 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 331.25 -2.00
+vertex 749.69 353.73 -2.00
+vertex 749.69 353.73 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 735.91 331.25 -2.00
+vertex 749.69 353.73 20.00
+vertex 735.91 331.25 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 735.91 331.25 20.00
+vertex 749.69 353.73 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 749.69 353.73 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 749.69 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 749.69 353.73 -2.00
+vertex 735.91 331.25 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 353.73 -2.00
+vertex 759.78 378.09 -2.00
+vertex 759.78 378.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 749.69 353.73 -2.00
+vertex 759.78 378.09 20.00
+vertex 749.69 353.73 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 749.69 353.73 20.00
+vertex 759.78 378.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 759.78 378.09 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 759.78 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 759.78 378.09 -2.00
+vertex 749.69 353.73 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 378.09 -2.00
+vertex 765.93 403.72 -2.00
+vertex 765.93 403.72 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 759.78 378.09 -2.00
+vertex 765.93 403.72 20.00
+vertex 759.78 378.09 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 759.78 378.09 20.00
+vertex 765.93 403.72 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 765.93 403.72 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 765.93 403.72 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 765.93 403.72 -2.00
+vertex 759.78 378.09 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 403.72 -2.00
+vertex 768.00 430.00 -2.00
+vertex 768.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 765.93 403.72 -2.00
+vertex 768.00 430.00 20.00
+vertex 765.93 403.72 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 765.93 403.72 20.00
+vertex 768.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 20.00
+vertex 768.00 430.00 20.00
+vertex 600.00 430.00 20.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 600.00 430.00 -2.00
+vertex 768.00 430.00 -2.00
+endloop
+endfacet
+facet normal 0 0 0
+outer loop
+vertex 600.00 430.00 -2.00
+vertex 768.00 430.00 -2.00
+vertex 765.93 403.72 -2.00
+endloop
+endfacet
+endsolid s
