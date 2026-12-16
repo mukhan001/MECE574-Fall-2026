@@ -1,0 +1,49 @@
+{
+  "data": {
+    "status": "ERROR: R1: no IK solution in the preferred configuration at [652.0, 0.0, 2558.5]",
+    "results": [],
+    "wall_time_s": 9.7,
+    "laser_switches": 0,
+    "laser_on_during_joint_moves": 0,
+    "R1_min_joint_limit_margin_deg": 108.49,
+    "R2_min_joint_limit_margin_deg": 1000000000.0,
+    "collisions_now": 0,
+    "simulation_speed": 3.0
+  },
+  "move_counts": {
+    "R1_MoveJ": 1,
+    "R1_MoveL": 2
+  },
+  "events": [
+    {
+      "t_wall_s": 0.1,
+      "who": "VISION",
+      "kind": "classify",
+      "msg": "Plate_01 -> RED -> text 'MECE 574'"
+    },
+    {
+      "t_wall_s": 0.1,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 0"
+    },
+    {
+      "t_wall_s": 0.1,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_R2_CLEAR = 0"
+    },
+    {
+      "t_wall_s": 1.64,
+      "who": "R1",
+      "kind": "attach",
+      "msg": "Plate_01 attached to R1_EdgeGripper"
+    },
+    {
+      "t_wall_s": 2.15,
+      "who": "CELL",
+      "kind": "error",
+      "msg": "R1: no IK solution in the preferred configuration at [652.0, 0.0, 2558.5]"
+    }
+  ]
+}

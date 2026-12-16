@@ -1,0 +1,280 @@
+{
+  "data": {
+    "mark_pose_error_mm": [
+      [
+        0.0,
+        -0.0,
+        0.0
+      ],
+      [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    "status": "OK",
+    "results": [
+      {
+        "plate": "Plate_01",
+        "color_read_rgba": [
+          0.85,
+          0.1,
+          0.1,
+          1.0
+        ],
+        "color_distance": 0.0,
+        "color_name": "RED",
+        "text": "MECE 574",
+        "path": {
+          "text": "MECE 574",
+          "scale_mm_per_unit": 0.48366013071895425,
+          "cap_height_mm": 10.156862745098039,
+          "limited_by": "width",
+          "bbox_mm": [
+            -22.0,
+            -5.078,
+            52.0,
+            5.078
+          ],
+          "marking_area_mm": [
+            -22.0,
+            -32.0,
+            52.0,
+            32.0
+          ],
+          "inside_area": true,
+          "strokes": 18,
+          "points": 137,
+          "laser_on_length_mm": 189.93,
+          "laser_off_travel_mm": 175.51
+        },
+        "focus_error_max_mm": 0.0,
+        "tool_axis_error_max_deg": 0.0,
+        "programs": {
+          "R1_Load": {
+            "time_s": 4.72,
+            "tcp_distance_mm": 1219.4,
+            "valid_ratio": 1.0,
+            "instructions_ok": 11.0,
+            "msg": ""
+          },
+          "R2_Mark": {
+            "time_s": 31.61,
+            "tcp_distance_mm": 2323.2,
+            "valid_ratio": 1.0,
+            "instructions_ok": 252.0,
+            "msg": ""
+          },
+          "R1_Unload": {
+            "time_s": 5.81,
+            "tcp_distance_mm": 1402.9,
+            "valid_ratio": 1.0,
+            "instructions_ok": 11.0,
+            "msg": ""
+          }
+        },
+        "cycle_time_estimate_s": 42.14,
+        "final_parent": "Outfeed_Slot_1",
+        "status": "MARKED"
+      },
+      {
+        "plate": "Plate_02",
+        "color_read_rgba": [
+          0.1,
+          0.65,
+          0.2,
+          1.0
+        ],
+        "color_distance": 0.0,
+        "color_name": "GREEN",
+        "text": "ROBOTICS",
+        "path": {
+          "text": "ROBOTICS",
+          "scale_mm_per_unit": 0.5138888888888888,
+          "cap_height_mm": 10.791666666666666,
+          "limited_by": "width",
+          "bbox_mm": [
+            -22.0,
+            -5.396,
+            52.0,
+            5.396
+          ],
+          "marking_area_mm": [
+            -22.0,
+            -32.0,
+            52.0,
+            32.0
+          ],
+          "inside_area": true,
+          "strokes": 13,
+          "points": 171,
+          "laser_on_length_mm": 219.54,
+          "laser_off_travel_mm": 119.12
+        },
+        "focus_error_max_mm": 0.0,
+        "tool_axis_error_max_deg": 0.0,
+        "programs": {
+          "R1_Load": {
+            "time_s": 4.91,
+            "tcp_distance_mm": 1606.5,
+            "valid_ratio": 1.0,
+            "instructions_ok": 11.0,
+            "msg": ""
+          },
+          "R2_Mark": {
+            "time_s": 30.78,
+            "tcp_distance_mm": 2223.8,
+            "valid_ratio": 1.0,
+            "instructions_ok": 256.0,
+            "msg": ""
+          },
+          "R1_Unload": {
+            "time_s": 6.34,
+            "tcp_distance_mm": 1820.9,
+            "valid_ratio": 1.0,
+            "instructions_ok": 11.0,
+            "msg": ""
+          }
+        },
+        "cycle_time_estimate_s": 42.03,
+        "final_parent": "Outfeed_Slot_2",
+        "status": "MARKED"
+      }
+    ],
+    "wall_time_s": 115.5,
+    "laser_switches": 62,
+    "laser_on_during_joint_moves": 0,
+    "R1_min_joint_limit_margin_deg": 108.49,
+    "R2_min_joint_limit_margin_deg": 190.48,
+    "collisions_now": 0,
+    "simulation_speed": 3.0
+  },
+  "move_counts": {
+    "R1_MoveJ": 8,
+    "R1_MoveL": 12,
+    "R2_MoveJ": 4,
+    "R2_MoveL": 370
+  },
+  "events": [
+    {
+      "t_wall_s": 0.07,
+      "who": "VISION",
+      "kind": "classify",
+      "msg": "Plate_01 -> RED -> text 'MECE 574'"
+    },
+    {
+      "t_wall_s": 0.07,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 0"
+    },
+    {
+      "t_wall_s": 0.07,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_R2_CLEAR = 0"
+    },
+    {
+      "t_wall_s": 1.44,
+      "who": "R1",
+      "kind": "attach",
+      "msg": "Plate_01 attached to R1_EdgeGripper"
+    },
+    {
+      "t_wall_s": 3.04,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 1"
+    },
+    {
+      "t_wall_s": 3.05,
+      "who": "R2",
+      "kind": "wait",
+      "msg": "SIG_PLATE_READY = 1 received"
+    },
+    {
+      "t_wall_s": 3.19,
+      "who": "R2",
+      "kind": "info",
+      "msg": "marking object created (collision exceptions set: 1, 1)"
+    },
+    {
+      "t_wall_s": 48.23,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_R2_CLEAR = 1"
+    },
+    {
+      "t_wall_s": 48.23,
+      "who": "R1",
+      "kind": "wait",
+      "msg": "SIG_R2_CLEAR = 1 received"
+    },
+    {
+      "t_wall_s": 50.13,
+      "who": "R1",
+      "kind": "detach",
+      "msg": "Plate_01 released on Outfeed_Slot_1"
+    },
+    {
+      "t_wall_s": 51.61,
+      "who": "VISION",
+      "kind": "classify",
+      "msg": "Plate_02 -> GREEN -> text 'ROBOTICS'"
+    },
+    {
+      "t_wall_s": 51.61,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 0"
+    },
+    {
+      "t_wall_s": 51.61,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_R2_CLEAR = 0"
+    },
+    {
+      "t_wall_s": 52.93,
+      "who": "R1",
+      "kind": "attach",
+      "msg": "Plate_02 attached to R1_EdgeGripper"
+    },
+    {
+      "t_wall_s": 54.45,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 1"
+    },
+    {
+      "t_wall_s": 54.45,
+      "who": "R2",
+      "kind": "wait",
+      "msg": "SIG_PLATE_READY = 1 received"
+    },
+    {
+      "t_wall_s": 54.58,
+      "who": "R2",
+      "kind": "info",
+      "msg": "marking object created (collision exceptions set: 1, 1)"
+    },
+    {
+      "t_wall_s": 111.75,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_R2_CLEAR = 1"
+    },
+    {
+      "t_wall_s": 111.75,
+      "who": "R1",
+      "kind": "wait",
+      "msg": "SIG_R2_CLEAR = 1 received"
+    },
+    {
+      "t_wall_s": 113.87,
+      "who": "R1",
+      "kind": "detach",
+      "msg": "Plate_02 released on Outfeed_Slot_2"
+    }
+  ]
+}

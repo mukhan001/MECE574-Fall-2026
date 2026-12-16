@@ -1,0 +1,3 @@
+copied D:/RoboDK/Library/01-Robot painting\Parts\UR10.robot
+exported UR5 to C:\Users\beyza\DOSYALARIM\Dersler\MECE.GRAD\MECE574\DualRobotLaserMarking\assets\UR5.robot
+assets: UR10.robot, UR5.robot

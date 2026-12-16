@@ -1,0 +1,15 @@
+{
+  "python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "executable": "D:\\RoboDK\\Python-Embedded\\python.exe",
+  "robodk_pkg": "?",
+  "rdk_version": "6.1.1.26991",
+  "path_library": "D:/RoboDK/Library/",
+  "path_station": "C:/Users/beyza/DOSYALARIM/Dersler/MECE.GRAD/MECE574/RoboDK-MCP/station",
+  "library_hits": [
+    "D:/RoboDK/Library/01-Robot painting\\Parts\\UR10.robot",
+    "D:/RoboDK/Library/06-Pick and Place\\Parts\\Gripper.robot",
+    "D:/RoboDK/Library/Add-in - Palletizing - Conveyor to pallet\\Parts\\Box-Gripper.robot"
+  ],
+  "ok": false,
+  "error": "Traceback (most recent call last):\n  File \"C:\\Users\\beyza\\AppData\\Local\\Temp\\probe_env1.py\", line 31, in <module>\n    colors[name] = it.getColor()\nAttributeError: 'Item' object has no attribute 'getColor'\n"
+}

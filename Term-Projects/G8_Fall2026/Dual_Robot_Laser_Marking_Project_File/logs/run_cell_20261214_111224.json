@@ -1,0 +1,68 @@
+{
+  "data": {
+    "mark_pose_error_mm": [
+      [
+        0.0,
+        -0.0,
+        0.0
+      ]
+    ],
+    "status": "ERROR: name 'eye' is not defined",
+    "results": [],
+    "wall_time_s": 48.6,
+    "laser_switches": 0,
+    "laser_on_during_joint_moves": 0,
+    "R1_min_joint_limit_margin_deg": 108.49,
+    "R2_min_joint_limit_margin_deg": 1000000000.0,
+    "collisions_now": 0,
+    "simulation_speed": 3.0
+  },
+  "move_counts": {
+    "R1_MoveJ": 2,
+    "R1_MoveL": 3
+  },
+  "events": [
+    {
+      "t_wall_s": 0.11,
+      "who": "VISION",
+      "kind": "classify",
+      "msg": "Plate_01 -> RED -> text 'MECE 574'"
+    },
+    {
+      "t_wall_s": 0.11,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 0"
+    },
+    {
+      "t_wall_s": 0.11,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_R2_CLEAR = 0"
+    },
+    {
+      "t_wall_s": 1.54,
+      "who": "R1",
+      "kind": "attach",
+      "msg": "Plate_01 attached to R1_EdgeGripper"
+    },
+    {
+      "t_wall_s": 3.05,
+      "who": "PLC",
+      "kind": "signal",
+      "msg": "SIG_PLATE_READY = 1"
+    },
+    {
+      "t_wall_s": 3.06,
+      "who": "R2",
+      "kind": "wait",
+      "msg": "SIG_PLATE_READY = 1 received"
+    },
+    {
+      "t_wall_s": 3.17,
+      "who": "CELL",
+      "kind": "error",
+      "msg": "name 'eye' is not defined"
+    }
+  ]
+}
