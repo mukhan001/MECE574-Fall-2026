@@ -1,0 +1,48 @@
+MECE 574 - check of the results without RoboDK
+
+1. Forward kinematics
+   flange, zero position  X 850.00  Y -0.00  Z 835.00 mm
+   flange, Home           X 775.00  Y 0.00  Z 760.00 mm
+   reach to the J5 axis: 1441.65 mm
+   TCP against RoboDK at 3407 points: largest difference 0.021 mm
+
+2. Inverse kinematics, start of S1
+   wrist centre (478.20, -351.97, 217.75) mm, r 518.77, D 562.61 mm, beta 74.03 deg
+   own solution  -36.355  -6.802  -50.658  -27.117  -78.126  58.715
+   RoboDK target -36.355  -6.802  -50.658  -27.117  -78.126  58.715
+
+3. Weld path (the wire tip is on the plate only during these 4 passes: S1, S2, S3a, S3b)
+   S1   250.1 mm in 41.73 s, distance from the seam <= 0.012 mm, work angle 45.0..45.0, travel angle 12.0..12.0 deg, joint speed <= 0.48 deg/s
+   S2   250.1 mm in 41.73 s, distance from the seam <= 0.012 mm, work angle 45.0..45.0, travel angle 12.0..12.0 deg, joint speed <= 0.48 deg/s
+   S3a  125.7 mm in 21.30 s, distance from the seam <= 0.014 mm, work angle 43.8..46.5, travel angle -20.0..12.0 deg, joint speed <= 5.60 deg/s
+   S3b  125.7 mm in 21.30 s, distance from the seam <= 0.014 mm, work angle 43.8..46.5, travel angle -20.0..12.0 deg, joint speed <= 5.60 deg/s
+
+4. Joints: limits, used range, highest speed
+   J1  limits   -170 ..  170   used  -40.19 ..  92.86 deg   68.7 deg/s
+   J2  limits    -90 ..  145   used  -23.41 ..  55.32 deg   51.4 deg/s
+   J3  limits   -190 ..  265   used  -51.09 ..   0.00 deg   44.7 deg/s
+   J4  limits   -190 ..  190   used  -48.28 ..  48.28 deg   42.1 deg/s
+   J5  limits   -180 ..  180   used -124.53 .. -44.56 deg   37.8 deg/s
+   J6  limits   -450 ..  450   used  -59.25 ..  59.25 deg   53.6 deg/s
+
+5. Singularities
+   smallest |J5| 44.6 deg
+   wrist centre from the J1 axis: 529 .. 1297 mm
+   wrist centre from the J2 axis: at most 1232 of 1366.7 mm (arm fully stretched)
+   |det J| / |det J(Home)|: 0.38 .. 1.45, sign changes: 0
+
+6. Linking moves: smallest distance of the torch from the part, the clamps and the table
+   Home - S1        34.5 mm
+   S1 - S2          23.9 mm
+   S2 - S3a         9.6 mm
+   S3a - S3b        12.7 mm
+   S3b - cleaning   37.2 mm
+   Cleaning - Home  356.4 mm
+   while welding: 6.3 mm (nozzle and rib, start of S3)
+
+7. Cycle time
+   arc_on              128.1 s
+   approach_retract     13.4 s
+   cleaning             15.5 s
+   linking              18.5 s
+   cycle               175.4 s   arc on 73 %

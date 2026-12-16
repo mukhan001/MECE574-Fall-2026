@@ -1,0 +1,144 @@
+{
+ "keep_out_zone": {
+  "top_above_table_mm": 40.0,
+  "tube_margin_mm": 15.0,
+  "rib_margin_mm": 8.0,
+  "blocked_targets": {
+   "S1 App": false,
+   "S1 Ret": false,
+   "S2 App": false,
+   "S2 Ret": false,
+   "S3a App": false,
+   "S3a Ret": false,
+   "S3b App": false,
+   "S3b Ret": false,
+   "S1 Start": true,
+   "S2 Start": true,
+   "S3a P06": true,
+   "S3b P06": true
+  }
+ },
+ "prm": {
+  "samples": 100,
+  "edges": 25,
+  "new_node_edges": 5,
+  "step_deg": 4,
+  "calc_time_s": 7.8
+ },
+ "join_programs": "Success",
+ "join_targets": "Success",
+ "checks": {
+  "Demo_Unsafe_S1_to_S2": {
+   "valid_instructions": 7.0,
+   "time_s": 4.61,
+   "distance_mm": 266.0,
+   "valid_ratio": 0.913,
+   "message": "(91.3 %) Collision detected. <br><br>Program: <strong>Demo_Unsafe_S1_to_S2</strong><br>Instruction 6: <strong>MoveL (S2 App)</strong>"
+  },
+  "Demo_Safe_S1_to_S2": {
+   "valid_instructions": 3.0,
+   "time_s": 4.22,
+   "distance_mm": 1092.3,
+   "valid_ratio": 1.0,
+   "message": "No problems found for this path<br>No collisions detected."
+  },
+  "Main_Weld_Cycle": {
+   "valid_instructions": 13.0,
+   "time_s": 82.15,
+   "distance_mm": 7350.7,
+   "valid_ratio": 1.0,
+   "message": "No problems found for this path<br>No collisions detected."
+  }
+ },
+ "links": {
+  "SStartHome2WeldS1": {
+   "points": [
+    "Home",
+    "S1 App"
+   ],
+   "time_s": 2.19,
+   "length_mm": 622.0,
+   "lowest_tip_above_plate_mm": 41.5,
+   "valid_ratio": 1.0
+  },
+  "SWeldS12WeldS2": {
+   "points": [
+    "S1 Ret",
+    "Home",
+    "S2 App"
+   ],
+   "time_s": 4.23,
+   "length_mm": 1092.0,
+   "lowest_tip_above_plate_mm": 41.5,
+   "valid_ratio": 1.0
+  },
+  "SWeldS22WeldS3a": {
+   "points": [
+    "S2 Ret",
+    "S3a App"
+   ],
+   "time_s": 1.54,
+   "length_mm": 39.0,
+   "lowest_tip_above_plate_mm": 39.9,
+   "valid_ratio": 1.0
+  },
+  "SWeldS3a2WeldS3b": {
+   "points": [
+    "S3a Ret",
+    "Home",
+    "S3 Safe",
+    "S3b App"
+   ],
+   "time_s": 4.89,
+   "length_mm": 915.0,
+   "lowest_tip_above_plate_mm": 39.9,
+   "valid_ratio": 1.0
+  },
+  "SWeldS3b2CleanTorch": {
+   "points": [
+    "S3b Ret",
+    "Clean App"
+   ],
+   "time_s": 2.94,
+   "length_mm": 1482.0,
+   "lowest_tip_above_plate_mm": 62.1,
+   "valid_ratio": 1.0
+  },
+  "SCleanTorch2EndHome": {
+   "points": [
+    "Cut App",
+    "Home"
+   ],
+   "time_s": 2.73,
+   "length_mm": 1313.0,
+   "lowest_tip_above_plate_mm": 464.2,
+   "valid_ratio": 1.0
+  },
+  "Demo_Safe_S1_to_S2": {
+   "points": [
+    "S1 Ret",
+    "Home",
+    "S2 App"
+   ],
+   "time_s": 4.23,
+   "length_mm": 1092.0,
+   "lowest_tip_above_plate_mm": 41.5,
+   "valid_ratio": 1.0
+  }
+ },
+ "main_instructions": [
+  "Start_Home",
+  "SStartHome2WeldS1",
+  "Weld_S1",
+  "SWeldS12WeldS2",
+  "Weld_S2",
+  "SWeldS22WeldS3a",
+  "Weld_S3a",
+  "SWeldS3a2WeldS3b",
+  "Weld_S3b",
+  "SWeldS3b2CleanTorch",
+  "Clean_Torch",
+  "SCleanTorch2EndHome",
+  "End_Home"
+ ]
+}
