@@ -1,0 +1,18 @@
+== rack seed 1
+negative controls caught
+static target poses 258 colliding 0 []
+S1 samples 2708 colliding pairs {}
+S2 samples 2468 colliding pairs {}
+S3 samples 2504 colliding pairs {}
+S3F samples 2895 colliding pairs {}
+S2F samples 2468 colliding pairs {}
+S3_nocorr samples 2847 colliding pairs {}
+== rack seed 39
+negative controls caught
+static target poses 258 colliding 0 []
+S1 samples 2574 colliding pairs {}
+S2 samples 2340 colliding pairs {}
+S3 samples 2568 colliding pairs {}
+S3F samples 3310 colliding pairs {}
+S2F samples 3385 colliding pairs {}
+S3_nocorr samples 2544 colliding pairs {}
