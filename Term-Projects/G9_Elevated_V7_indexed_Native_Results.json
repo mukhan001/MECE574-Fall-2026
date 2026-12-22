@@ -1,0 +1,9 @@
+{
+  "strategy": "indexed",
+  "painted_passes": 32,
+  "native_target_hits_percent": 96.5847942153277,
+  "particles": 190296.0,
+  "passes_without_added_target_hits": [],
+  "collision_pairs": 65,
+  "current_collisions": 0
+}
