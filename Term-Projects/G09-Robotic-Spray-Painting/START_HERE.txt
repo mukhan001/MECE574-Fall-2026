@@ -1,0 +1,36 @@
+MECE574 – GROUP G9 – FALL 2026
+Automated 3D Robotic Spray Painting – V7 NATIVE DEPOSITION
+Alaa Wael Taha Elsayed Mohamed Nadr (23244410047)
+Zoha Rizwan Rahiman (23244410054)
+
+1. Extract this ZIP into a writable folder.
+2. Open Technical/G9_3D_Spray_Painting_FINAL_SUBMISSION.rdk in RoboDK.
+3. For the native spray demonstration, use the station's Painting_Demo
+   program if its assets are available. For a portable external entrypoint,
+   open a terminal in Technical and run:
+       python Painting_Demo.py --strategy synchronized --speed 5
+   Or use --strategy indexed / both. Python must have the RoboDK package installed.
+   Start from the verified home pose with 65 active collision pairs and zero
+   current collisions. This demo uses saved V7 cycles; no replanning is necessary.
+   Speed 5 is the setting for the recorded results. Faster visual playback can
+   reduce the number of particles; it does not recreate the same native statistics.
+4. Report/G9_Final_Report.pdf and .docx contain the final final report.
+5. Presentation/G9_Final_Presentation.pptx contains the updated slides.
+6. The Technical directory includes the original mesh, optimized surface paths,
+   both V7 plans/cycles, tested user native-result records, an actual native
+   painted screenshot, planning code and reproducible offline comparison.
+   Development is retained for process evidence, not to run on the final station.
+
+Recorded native results:
+Indexed: 32 passes, 190296 particles, 96.584794% target hits.
+Synchronized: 32 passes, 188856 particles, 96.577286% target hits.
+Both: 608 waypoints, 576 painting segments; all passes added target hits.
+65 active collision pairs; reported 0 current collisions after playback.
+Geometric area estimate: 100% both; not measured paint thickness.
+Full-cycle singularity screening identified near-singular transfer samples.
+
+The station is the final RDK, copied unchanged.
+Native spray was tested in the student's local RoboDK. External replay syntax,
+saved plan/cycle correspondence, archive integrity, and document opening
+were checked offline. The newly packaged external replay has not been
+executed in RoboDK on this computer. Live demonstration is the primary playback evidence.
